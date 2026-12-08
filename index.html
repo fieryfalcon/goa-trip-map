@@ -109,7 +109,7 @@ details{font-size:12px;color:var(--muted)} details p{margin:4px 0} summary{curso
   <aside>
     <header>
       <h1>Goa, 24–27 Dec</h1>
-      <p class="sub">4 people · 3 nights (24, 25, 26 Dec) · check in Thu 24 morning, check out Sun 27 by 11, train back to Bangalore that evening.</p>
+      <p class="sub">5 people · 3 nights (24, 25, 26 Dec) · check in Thu 24 morning, check out Sun 27 by 11, train back to Bangalore that evening.</p>
     </header>
 
     <section id="verdict-sec" hidden>
@@ -134,7 +134,7 @@ details{font-size:12px;color:var(--muted)} details p{margin:4px 0} summary{curso
         <span><i class="pill hostel" style="transform:none">₹9k</i>Hostel</span>
         <span><i class="ln"></i>Suggested route</span>
       </div>
-      <p class="note" style="margin:8px 0 0">Prices are the total for all 4 people for 3 nights, as shown on the site with these dates. ★ marks the judge's pick in each area.</p>
+      <p class="note" style="margin:8px 0 0">Prices are the total for all 5 people for 3 nights, as shown on the site with these dates. ★ marks the judge's pick in each area.</p>
     </section>
 
     <section>
@@ -148,7 +148,7 @@ details{font-size:12px;color:var(--muted)} details p{margin:4px 0} summary{curso
       <div id="daysN"></div>
     </section>
     <section>
-      <h2>Plan if you stay South (Palolem base)</h2>
+      <h2>Plan if you stay South (Varca base)</h2>
       <div id="daysS"></div>
     </section>
     <p class="note" id="stamp"></p>
@@ -201,7 +201,7 @@ const ZONES = [
   {k:"anjuna", n:"Anjuna–Vagator–Siolim", side:"North", ll:[[15.635,73.728],[15.636,73.800],[15.595,73.810],[15.570,73.795],[15.568,73.738]]},
   {k:"mandrem", n:"Morjim–Ashwem–Mandrem–Arambol", side:"North", ll:[[15.705,73.695],[15.705,73.725],[15.640,73.740],[15.625,73.735],[15.625,73.718],[15.660,73.705]]},
   {k:"panjim", n:"Panjim (Goa island)", side:"Central", ll:[[15.510,73.790],[15.510,73.880],[15.470,73.880],[15.440,73.820],[15.455,73.795]]},
-  {k:"colva", n:"Majorda–Colva–Benaulim", side:"South", ll:[[15.345,73.895],[15.345,73.920],[15.220,73.950],[15.220,73.925]]},
+  {k:"colva", n:"Colva–Benaulim–Varca", side:"South", ll:[[15.345,73.895],[15.345,73.920],[15.190,73.960],[15.190,73.930]]},
   {k:"palolem", n:"Agonda–Palolem–Patnem", side:"South", ll:[[15.055,73.975],[15.055,74.000],[15.000,74.050],[14.975,74.055],[14.975,74.025],[15.030,73.985]]}
 ];
 
@@ -212,10 +212,10 @@ const DAYS_N = [
   {l:"Sun 27", t:"Check out 11:00 → Old Goa basilica → Fontainhas → Mandovi cruise → train (Karmali/Thivim is closest).", stops:["Basilica of Bom Jesus, Old Goa","Fontainhas, Panjim","Mandovi River Sunset Cruise"]}
 ];
 const DAYS_S = [
-  {l:"Thu 24", t:"Arrive at Madgaon, cab to Palolem (≈1 h). Palolem beach sunset, Christmas Eve at the shacks or midnight mass.", stops:["Palolem Beach"]},
-  {l:"Fri 25", t:"Boat from Palolem to Butterfly Beach (dolphins), then Agonda and Cola lagoon.", stops:["Palolem Beach","Butterfly Beach","Cola Beach lagoon"]},
-  {l:"Sat 26", t:"Cabo de Rama fort in the morning, then a day trip north: Old Goa basilica → Fontainhas → back by evening (≈2 h each way). Or stay lazy at Galgibaga.", stops:["Cabo de Rama Fort","Basilica of Bom Jesus, Old Goa","Fontainhas, Panjim"]},
-  {l:"Sun 27", t:"Check out 11:00 → Galgibaga turtle beach → Colva for lunch → train from Madgaon.", stops:["Galgibaga Beach","Colva Beach"]}
+  {l:"Thu 24", t:"Arrive at Madgaon (20–25 min to Varca). Afternoon on Varca/Benaulim beach, Christmas Eve midnight mass at a village church.", stops:["Colva Beach"]},
+  {l:"Fri 25", t:"Day trip south (≈1 h): Cabo de Rama fort → Palolem → boat to Butterfly Beach.", stops:["Cabo de Rama Fort","Palolem Beach","Butterfly Beach"]},
+  {l:"Sat 26", t:"Day trip north (≈1 h): Old Goa basilica → Fontainhas → Fort Aguada sunset.", stops:["Basilica of Bom Jesus, Old Goa","Fontainhas, Panjim","Fort Aguada & Lighthouse"]},
+  {l:"Sun 27", t:"Slow morning on the beach, check out 11:00, lunch at Colva, train from Madgaon.", stops:["Colva Beach"]}
 ];
 
 // ---------- MAP ----------
@@ -277,7 +277,7 @@ LIST.forEach((s,i)=>{
   s.id = 'L'+i;
   const img = s.img?.[0] ? `<img class="pop-img" src="${esc(s.img[0])}" alt="" loading="lazy">` : '';
   const m = L.marker(s.ll,{zIndexOffset:500+(s.pick?100:0),icon:L.divIcon({className:'',html:`<span class="pill ${s.t}${s.pick?' pick':''}">${s.pick?'★ ':''}${fmtK(s.p)}</span>`,iconSize:[0,0]})});
-  m.bindPopup(`${img}<span class="tag t-${s.t}">${TYPE[s.t].l} · ${esc(s.a)}</span><h3>${esc(s.n)}</h3>${stars(s)} (${s.rc} reviews)${s.b?' · '+esc(s.b):''}<br><b>${inr(s.p)}</b> for 4 people, 3 nights<br><span class="note">${esc(s.pn||'')}</span>${s.j?`<p class="jn">${esc(s.j)}</p>`:''}<a href="${esc(s.u)}" target="_blank" rel="noopener">Open on ${siteOf(s.u)} ↗</a>`,{maxWidth:290});
+  m.bindPopup(`${img}<span class="tag t-${s.t}">${TYPE[s.t].l} · ${esc(s.a)}</span><h3>${esc(s.n)}</h3>${stars(s)} (${s.rc} reviews)${s.b?' · '+esc(s.b):''}<br><b>${inr(s.p)}</b> for 5 people, 3 nights<br><span class="note">${esc(s.pn||'')}</span>${s.j?`<p class="jn">${esc(s.j)}</p>`:''}<a href="${esc(s.u)}" target="_blank" rel="noopener">Open on ${siteOf(s.u)} ↗</a>`,{maxWidth:290});
   markers[s.id]=m; groups[s.t].addLayer(m);
 });
 

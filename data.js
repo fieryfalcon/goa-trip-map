@@ -1,13 +1,13 @@
-// Generated from the judged research (8 Dec 2026). Prices: total for 4 people, 24–27 Dec, 3 nights.
+// Generated from the judged research (8 Dec 2026). Prices: total for 5 people, 24–27 Dec, 3 nights.
 const LIST=[
 {
 "t": "airbnb",
 "z": "calangute",
 "n": "Candolim 2BR with Pool",
 "a": "Candolim",
-"u": "https://www.airbnb.co.in/rooms/40626637?check_in=2026-12-24&check_out=2026-12-27&adults=4",
-"p": 32389,
-"pn": "Whole 2BR, 3 nights, all fees; re-checked 8 Dec",
+"u": "https://www.airbnb.co.in/rooms/40626637?check_in=2026-12-24&check_out=2026-12-27&adults=5",
+"p": 34639,
+"pn": "Whole 2BR, 3 nights, 5 guests, all fees (checked 8 Dec). Max 6 guests",
 "r": 4.8,
 "rs": 5,
 "rc": 179,
@@ -15,7 +15,7 @@ const LIST=[
 15.5146,
 73.7709
 ],
-"b": "2BR · 2 beds · 2 bath (sleeps 6)",
+"b": "2BR · 2 queen beds + 2 floor mattresses · 2 bath",
 "ph": "Modern, clean and well kept: green sofas, dining table, balcony, bright walls; shared pool looks tidy and attractive with loungers amid greenery.",
 "rv": "Superhost; Airbnb summary praises responsive, helpful hosts and the shared pool; ~10 min walk to Candolim beach. Individual review text could not be loaded, so cleanliness/noise detail unverified.",
 "pros": [
@@ -27,67 +27,32 @@ const LIST=[
 "cons": [
 "Calangute/Baga crowds 10 min away",
 "Review text not read",
-"Shared pool"
+"Shared pool",
+"Only 2 real beds: 5th/4th sleeper on floor mattress or sofa",
+"5th person sleeps on a floor mattress"
 ],
 "img": [
 "img/calangute_0.jpg"
 ],
-"pick": true,
-"j": "Best North-coast flat: 2 baths, pool, Candolim is the calmer end of the Calangute strip.",
-"v": true
-},
-{
-"t": "airbnb",
-"z": "calangute",
-"n": "Candolim 2BHK Garden Flat",
-"a": "Candolim",
-"u": "https://www.airbnb.co.in/rooms/11594658?check_in=2026-12-24&check_out=2026-12-27&adults=4",
-"p": 24000,
-"pn": "Whole 2BHK, 3 nights, 4 guests, 'prices include all fees' as shown",
-"r": 4.84,
-"rs": 5,
-"rc": 83,
-"ll": [
-15.5191,
-73.7682
-],
-"b": "2BR · 2 beds · 1 bath",
-"ph": "Clean and bright but dated: pink/yellow painted walls, wrought-iron furniture, tiled floors, private balcony with coconut palms and a garden. Plain, tidy, not stylish.",
-"rv": "Guest Favourite; Airbnb summary says host Anish is helpful/responsive with local tips, ~5 min walk to Candolim beach. Individual review text could not be loaded, so cleanliness/noise/crowd detail unverified. Only 1 bathroom for 4 adults.",
-"pros": [
-"Cheapest strong option, well inside budget",
-"Guest Favourite, 4.84 from 83 reviews",
-"Private balcony + fenced garden",
-"Candolim is calmer than Calangute/Baga"
-],
-"cons": [
-"Dated decor",
-"Single bathroom for 4 adults",
-"Review text not read"
-],
-"img": [
-"img/calangute_1.jpg"
-],
 "pick": false,
-"j": "Cheapest decent flat in the area, but one bathroom for four is a squeeze.",
-"v": false
+"j": "Re-checked 8 Dec: available, ₹34,639. Nice flat, but beds are 2 queens + floor mattresses."
 },
 {
 "t": "hostel",
 "z": "calangute",
 "n": "The Hosteller Bam",
 "a": "Calangute",
-"u": "https://www.booking.com/hotel/in/the-hosteller-bam-goa-calangute.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&selected_currency=INR&no_rooms=1",
-"p": 26776,
-"pn": "4 beds in 6-bed mixed AC dorm: 4 × (6,334 + 360 tax), Late Escape price on the signed-in Booking account; public price ~39.8k",
+"u": "https://www.booking.com/hotel/in/the-hosteller-bam-goa-calangute.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&no_rooms=1&selected_currency=INR",
+"p": 33469,
+"pn": "5 beds in 6-bed mixed AC dorm: 5 x (6,334 + 360 tax), Late Escape deal / Genius account price; free cancel before 17 Dec",
 "r": 9.5,
 "rs": 10,
-"rc": 84,
+"rc": 82,
 "ll": [
 15.5393,
 73.76333
 ],
-"b": "4 beds in 6-bed mixed dorm (AC, balcony); private doubles 22-34k per room",
+"b": "5 beds in 6-bed mixed dorm (AC, balcony); private doubles ₹22-27k per room, max 2 each",
 "ph": "Judge viewed Booking gallery: new build, clean pool with loungers, modern dorms with wood bunks and AC; looks fresh and well kept.",
 "rv": "Booking 9.5 overall, cleanliness 9.8, location 9.6; reviews praise newness, friendly staff, common areas and organisation. Loud/party crowd at Christmas not checked. Checked other Calangute/Candolim/Baga hostels on Booking: goSTOPS Candolim (6.7, ₹37.8k private room, 3.4 km out), others far away or poorly rated, so nothing cheaper and decent; Bam kept.",
 "pros": [
@@ -102,17 +67,16 @@ const LIST=[
 ],
 "img": [],
 "pick": false,
-"j": "Slick new hostel with a pool, now affordable thanks to a Late Escape deal; still a party-zone hostel.",
-"v": true
+"j": "Fits 5 as dorm beds; 4 strangers-free only if you take 5 of 6 beds (1 stranger). Genius/Late Escape price."
 },
 {
 "t": "hotel",
 "z": "calangute",
 "n": "Jackson's Beach House (duplex)",
 "a": "Calangute",
-"u": "https://www.booking.com/hotel/in/buddy-39-s-beach-house.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&selected_currency=INR&no_rooms=1",
-"p": 33672,
-"pn": "Duplex Apartment for 4, 3 nights: 28,536 + 5,136 tax; only 1 left on 8 Dec",
+"u": "https://www.booking.com/hotel/in/buddy-39-s-beach-house.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&no_rooms=1&selected_currency=INR",
+"p": 34345,
+"pn": "Duplex Apartment max 5 guests, 3 double beds, 3 nights: 29,106 + 5,239 tax; non-refundable; only 1 left",
 "r": 8.8,
 "rs": 10,
 "rc": 229,
@@ -120,7 +84,7 @@ const LIST=[
 15.53669,
 73.76227
 ],
-"b": "Duplex apartment 70 m² · 3 double beds · kitchen",
+"b": "Duplex 70 m2 · 3 double beds · kitchen (max 5)",
 "ph": "Judge viewed Booking gallery: bright modern rooms, AC, glossy tiles, kitchenette; bathroom basic (plastic fittings). Clean, not stylish.",
 "rv": "Booking 8.8 from 229, staff 9.4; ~0.8 km to Calangute beach. Review text not read.",
 "pros": [
@@ -135,17 +99,16 @@ const LIST=[
 ],
 "img": [],
 "pick": false,
-"j": "A whole 70 m² duplex for 4 at ₹33.7k, but it sits in the busiest stretch of Calangute.",
-"v": true
+"j": "Fits exactly 5 (3 doubles). ₹34.3k, non-refundable, last unit."
 },
 {
 "t": "airbnb",
 "z": "anjuna",
 "n": "Savera Homes, Assagao",
 "a": "Assagao",
-"u": "https://www.airbnb.co.in/rooms/1241986227490949843?check_in=2026-12-24&check_out=2026-12-27&adults=4",
+"u": "https://www.airbnb.co.in/rooms/1241986227490949843?check_in=2026-12-24&check_out=2026-12-27&adults=5",
 "p": 34420,
-"pn": "Whole 2BR, 3 nights, all fees; re-checked 8 Dec",
+"pn": "Whole 2BR, 3 nights, 5 guests, all fees (checked 8 Dec); no extra-guest fee",
 "r": 4.8,
 "rs": 5,
 "rc": 92,
@@ -153,7 +116,7 @@ const LIST=[
 15.5979,
 73.7734
 ],
-"b": "2BR · 3 beds · 1.5 bath · sleeps 6",
+"b": "2BR · 2 double beds + 1 sofa bed · 1.5 bath",
 "ph": "Bright, clean, modern flat with high ceilings, wood furniture, AC in bedrooms and a leafy balcony; looks well kept. Bedrooms are narrow but tidy.",
 "rv": "Praise for hospitality/host (45 mentions), cleanliness (36), pool (17); category cleanliness 4.8. A few complaints: one review said place not clean, bad-tasting filtered water with a smell, hot water not working. Inland Assagao, so no beach crowd but not on the beach.",
 "pros": [
@@ -166,200 +129,162 @@ const LIST=[
 "Not walkable to beach (Anjuna beach roughly a short ride)",
 "1.5 bath only",
 "Occasional hot water and water-filter complaints",
-"Shared pool may be busy at Christmas"
+"Shared pool may be busy at Christmas",
+"5th person on the sofa bed"
 ],
 "img": [
-"img/anjuna_4.jpg"
+"img/anjuna_3.jpg"
 ],
 "pick": true,
-"j": "Leafy Assagao flat with pools, away from Anjuna crowds but a ride to any beach.",
-"v": true
+"j": "Anjuna-zone pick. Re-checked 8 Dec: available for 5 at ₹34,420; 2 doubles + sofa bed. Leafy Assagao, away from the crowded beaches."
+},
+{
+"t": "airbnb",
+"z": "calangute",
+"n": "Snug 3BH, Arpora (Pool, Jacuzzi)",
+"a": "Arpora (between Baga and Anjuna)",
+"u": "https://www.airbnb.co.in/rooms/9071915?check_in=2026-12-24&check_out=2026-12-27&adults=5",
+"p": 36665,
+"pn": "3BR, 3 nights, 5 guests, incl. fees (was 45,359); max 6. Jacuzzi ₹1200/session, sauna ₹1000 extra",
+"r": 4.79,
+"rs": 5,
+"rc": 497,
+"ll": [
+15.5634,
+73.765
+],
+"b": "3BR · 3 real beds (1 double, 2 king) + floor mattresses · 2 bath",
+"ph": "Viewed 3 photos: bedrooms bright with wooden windows and clean linen, living room cosy with AC; a bit old/ethnic-styled but tidy.",
+"rv": "Superhost, 497 reviews 4.79 (cleanliness 4.7); praise pool, hospitality (340 mentions), location. One recent 3-star review: old building, bedding/washrooms not clean, no kitchen in flat. Listed as aparthotel room; 10pm quiet hours, no drinking by the pool.",
+"pros": [
+"3 bedrooms for 5",
+"497 reviews",
+"Pool, jacuzzi, sauna",
+"Near Anjuna/Baga clubs"
+],
+"cons": [
+"Dated building, one cleanliness complaint",
+"No kitchen in the flat",
+"10pm quiet hours",
+"₹36.7k",
+"In the Baga/Arpora party belt",
+"Extra floor mattresses listed, but not needed for 5"
+],
+"img": [
+"img/calangute_4.jpg"
+],
+"pick": true,
+"j": "Calangute-zone pick for 5: the only North flat where all 5 sleep on real beds (2+2+1). Re-checked 8 Dec: available, ₹36,665."
 },
 {
 "t": "airbnb",
 "z": "anjuna",
-"n": "Homely 2BHK with Pool, Parra",
-"a": "North Goa (Mapusa/Anjuna side, near Parra)",
-"u": "https://www.airbnb.co.in/rooms/53694351?check_in=2026-12-24&check_out=2026-12-27&adults=4",
-"p": 36000,
-"pn": "3 nights, 4 guests, total on listing page (slightly above the 35k target)",
-"r": 4.9,
+"n": "2BHK Home Siolim (near Thalassa)",
+"a": "Siolim",
+"u": "https://www.airbnb.co.in/rooms/1685525781482369059?check_in=2026-12-24&check_out=2026-12-27&adults=5",
+"p": 38417,
+"pn": "2BR house, 3 nights, 5 guests, all fees; sleeps 6",
+"r": 4.94,
 "rs": 5,
-"rc": 29,
+"rc": 16,
 "ll": [
-15.621,
-73.7903
+15.616,
+73.757
 ],
-"b": "2BR · 2 beds · 2 bath · sleeps 5",
-"ph": "Spacious, polished living/dining area with good lighting and tasteful furniture; looks clean and modern. Bedrooms not viewed.",
-"rv": "Hospitality (16 mentions) and cleanliness (9) praised, cleanliness 4.8, communication 5.0; guest 3 days ago said excellent stay with on-spot staff. House rules: strict no noise after 10pm, no hookah.",
+"b": "2BR · double + small double + sofa bed · 2 bath",
+"ph": "Viewed 3 photos: warm, stylish bedrooms with plants and AC, modern clean bathroom with geyser.",
+"rv": "4.94 from 16 reviews; guests say clean, comfortable, exactly as described, helpful host.",
 "pros": [
-"4.9 rating",
-"2 full bathrooms",
-"Pool, AC, wifi",
-"Strict quiet hours, calm"
+"4.94",
+"2 baths",
+"Walkable to Thalassa/riverside cafes",
+"Quiet"
 ],
 "cons": [
-"₹36k, above target",
-"Strict 10pm noise rule limits party use",
-"Inland, needs vehicle for beaches",
-"Only 29 reviews"
+"₹38.4k, near ceiling",
+"Only 16 reviews",
+"Sofa bed for 5th",
+"Inland, vehicle needed for beaches",
+"5th person on the sofa bed"
 ],
 "img": [
 "img/anjuna_5.jpg"
 ],
 "pick": false,
-"j": "Polished and calm, but ₹36k with a strict 10pm quiet rule kills the party angle.",
-"v": false
+"j": "Replacement for Homely Parra; fits 5 with a sofa bed, cheaper than Homely."
 },
 {
 "t": "hostel",
 "z": "anjuna",
-"n": "Mitra Hostel Vagator",
+"n": "GoArize by Rootsvilla Vagator",
 "a": "Vagator",
-"u": "https://www.booking.com/hotel/in/mitra-hostel-vagator.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&selected_currency=INR&no_rooms=1",
-"p": 23468,
-"pn": "4 beds in 6-bed mixed AC dorm: 4 × (5,552 + 315 tax); 4 beds left on 8 Dec",
-"r": 8.4,
+"u": "https://www.booking.com/hotel/in/dremy-boho-haven.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&no_rooms=1&selected_currency=INR",
+"p": 31185,
+"pn": "5 beds in 6-bed mixed dorm: 29,700 + 1,485 tax; free cancellation",
+"r": 8.1,
 "rs": 10,
-"rc": 324,
+"rc": 52,
 "ll": [
-15.59992,
-73.73666
+15.59324,
+73.7525
 ],
-"b": "4 beds in 6-bed mixed dorm (bunks)",
-"ph": "Judge viewed Booking gallery: red-roof cottages under big trees, neon bar, group-party shots; dorm interiors barely shown.",
-"rv": "Google 4.7/755 (Booking 8.4/324). Praise: clean rooms, friendly staff, location. Complaints: a recent 4/5 said rooms spacious but washroom housekeeping checklist not actually done; a 1/5 about a booking denied at check-in (a bachelor-group policy). Party area, so expect noise.",
+"b": "5 beds in 6-bed mixed dorm (bunks)",
+"ph": "Not viewed (Booking image URLs blocked in tool).",
+"rv": "Booking 8.1/52; cleanliness 8.5, comfort 8.5, wifi 7.5; praise location 5-10 min drive to party spots and beaches, friendly host and food.",
 "pros": [
-"Mixed dorm for 4, no gender issue",
-"Rs23.5k total, cheapest credible option",
-"Large review base"
+"Cheaper than other Anjuna 5-bed options",
+"Cleanliness 8.5",
+"Free cancel"
 ],
 "cons": [
-"Washroom cleanliness complaint",
-"May refuse bachelor/all-male groups at check-in (one review) - confirm before booking",
-"Vagator party noise",
-"Dorm photos not seen"
+"Photos not reviewed",
+"Wifi 7.5",
+"Mixed dorm, 1 stranger"
 ],
-"img": [
-"img/anjuna_6.jpg"
-],
+"img": [],
 "pick": false,
-"j": "Jungle-cottage party hostel near Chapora; cheap, but confirm they accept an all-friends group.",
-"v": true
+"j": "Replacement for Mitra (only 4 beds). Other Anjuna hostels cost ₹37-42k or female-only dorms."
 },
 {
 "t": "hotel",
 "z": "anjuna",
-"n": "NomadGao Vila Nova",
-"a": "Anjuna",
-"u": "https://www.booking.com/hotel/in/charming-wfh-friendly-cottage-nomadgao.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&selected_currency=INR&no_rooms=2",
-"p": 39898,
-"pn": "2 × Deluxe Double with Balcony, 3 nights: 2 × (18,876 + 1,073 tax); 3 left on 8 Dec",
-"r": 9.6,
+"n": "Rocha's Stay (2 Family Junior Suites)",
+"a": "Calangute/Arpora near Tito's Lane",
+"u": "https://www.booking.com/hotel/in/rochas-stay-walk-to-titos-lane-and-beach.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&no_rooms=2&selected_currency=INR",
+"p": 31494,
+"pn": "2 x Family Junior Suite (3 twin beds each, max 3): 29,994 + 1,500 tax; breakfast included; free cancel before 23 Dec, pay at property",
+"r": 9.8,
 "rs": 10,
-"rc": 28,
+"rc": 112,
 "ll": [
-15.58391,
-73.75109
+15.55498,
+73.7576
 ],
-"b": "2 double rooms (16 m², AC, balcony)",
-"ph": "Judge viewed Booking gallery: small, bright, white rooms with AC, desk, neat bathroom with green tiles; simple and clean.",
-"rv": "Booking 9.6 from 28 reviews; guests praise wifi, staff and calm. Review text not read in depth.",
+"b": "2 suites x 3 twin beds, AC, private bath, pool, parking",
+"ph": "Not viewed (Booking image URLs blocked).",
+"rv": "9.8 is an external score from 112 reviews on other sites (new on Booking). Described as a 2BHK 500 m from the beach, steps from Tito's Lane, i.e. the busy Calangute/Baga strip.",
 "pros": [
-"9.6 Booking score",
-"Free cancellation",
-"Balcony rooms, social/cowork hotel"
+"₹31.5k with breakfast",
+"No card needed, free cancel",
+"Pool and parking"
 ],
 "cons": [
-"₹39.9k, at the ceiling",
-"Rooms only 16 m²",
-"Only 28 reviews"
+"Booking score is external only",
+"Right in Tito's Lane crowd zone",
+"Photos not seen"
 ],
 "img": [],
 "pick": false,
-"j": "Clean, quiet cowork-style rooms, but ₹39.9k for two small doubles is poor value.",
-"v": true
-},
-{
-"t": "airbnb",
-"z": "mandrem",
-"n": "Riverfront Resort 2BHK, Agarvado",
-"a": "Agarvado / Morjim",
-"u": "https://www.airbnb.co.in/rooms/1211419288749771907?check_in=2026-12-24&check_out=2026-12-27&adults=4",
-"p": 36174,
-"pn": "whole 2BR apartment, 3 nights, as shown (free cancellation before 19 Dec)",
-"r": 4.96,
-"rs": 5,
-"rc": 25,
-"ll": [
-15.641,
-73.7594
-],
-"b": "2BR · 2 double beds · 2 bath (sleeps 6)",
-"ph": "Bright, modern, tidy living room with tray lighting, AC and neat dining area; private balcony looks onto palms and rooftops. Clean and well kept, not a beach view.",
-"rv": "Guest favourite; reviews rave about a very caring host, cleanliness and comfort. No cleanliness or crowd complaints seen; downside is location, a drive from the beach (listing says ~9 min).",
-"pros": [
-"4.96 Guest favourite",
-"Host very responsive",
-"Clean, modern, AC",
-"Quiet resort complex, away from the crowds"
-],
-"cons": [
-"Needs a scooter or taxi to Morjim/Ashwem beach",
-"Above the 35k target (slightly)",
-"Only 25 reviews"
-],
-"img": [
-"img/mandrem_8.jpg"
-],
-"pick": false,
-"j": "Nicest flat in the quiet North, but ₹36k and a drive to the beach.",
-"v": false
-},
-{
-"t": "airbnb",
-"z": "mandrem",
-"n": "Riverfront Garden Retreat, Gude",
-"a": "Gude / Morjim river side",
-"u": "https://www.airbnb.co.in/rooms/1586306662031643705?check_in=2026-12-24&check_out=2026-12-27&adults=4",
-"p": 27758,
-"pn": "whole 2BR apartment, 3 nights, as shown",
-"r": 4.69,
-"rs": 5,
-"rc": 32,
-"ll": [
-15.6292,
-73.755
-],
-"b": "2BR · 2 double beds · 2 bath",
-"ph": "Simple, clean bedrooms with fresh linen and a balcony overlooking mangroves and water; pleasant and peaceful but plain, not luxurious.",
-"rv": "Cleanliness scores 4.8 and most guests call it peaceful and relaxing, but it is remote and far from the main beaches. One 1-star review (Aug 2026) cites a dirty riverside, mosquitoes and difficult parking.",
-"pros": [
-"Cheapest verified Airbnb in area",
-"Peaceful, mangrove-river view",
-"Available for the dates"
-],
-"cons": [
-"Far from beaches, needs a vehicle",
-"Mosquitoes and murky riverside reported",
-"Few tourists or restaurants nearby"
-],
-"img": [
-"img/mandrem_9.jpg"
-],
-"pick": false,
-"j": "Cheap and peaceful, but remote with mosquito complaints.",
-"v": false
+"j": "Replacement for NomadGao; cheap and well rated but not really Anjuna and in the crowded stretch."
 },
 {
 "t": "hostel",
 "z": "mandrem",
 "n": "Mitra Hostel Arambol",
 "a": "Arambol",
-"u": "https://www.booking.com/hotel/in/mitra-hostel.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&selected_currency=INR&no_rooms=1",
-"p": 25080,
-"pn": "4 beds in mixed AC dorm: 4 × (5,933 + 337 tax), signed-in Genius price on 8 Dec",
+"u": "https://www.booking.com/hotel/in/mitra-hostel.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&selected_currency=INR&no_rooms=1",
+"p": 31349,
+"pn": "5 beds in mixed AC dorm: 5 x (5,933 + 337 tax), signed-in Genius price, 8 Dec; free cancel before 17 Dec",
 "r": 9.0,
 "rs": 10,
 "rc": 463,
@@ -367,7 +292,7 @@ const LIST=[
 15.6917852,
 73.7041663
 ],
-"b": "4 dorm beds",
+"b": "5 dorm beds (bunks)",
 "ph": "Viewed 2 Google photos: a tree-shaded courtyard with colourful murals, floor cushions and a busy social vibe; looks lived-in and arty rather than polished, no obvious dirt.",
 "rv": "Google 4.8 on 856 reviews (Booking 9.0 on 463); guests praise the vibe, staff and clean rooms/washrooms. It is a party/social hostel in busy Arambol, so expect noise.",
 "pros": [
@@ -380,20 +305,19 @@ const LIST=[
 "Arambol town centre is crowded"
 ],
 "img": [
-"img/mandrem_10.jpg"
+"img/mandrem_8.jpg"
 ],
 "pick": false,
-"j": "Arty social hostel with huge review base; Arambol is lively, not quiet.",
-"v": true
+"j": "Arty social hostel with huge review base; Arambol is lively, not quiet."
 },
 {
 "t": "hotel",
 "z": "mandrem",
 "n": "Avalon Inn, Mandrem",
 "a": "Mandrem",
-"u": "https://www.booking.com/hotel/in/avalon-inn.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&selected_currency=INR&no_rooms=2",
-"p": 24676,
-"pn": "2 × Bungalow with Fan, 3 nights: 2 × (11,750 + 588 tax); 5 left, free cancel before 10 Dec",
+"u": "https://www.booking.com/hotel/in/avalon-inn.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&selected_currency=INR&no_rooms=3",
+"p": 37014,
+"pn": "3 fan bungalows x 3 nights: 3 x (11,750 + 588 tax). Free cancellation only before 10 Dec 2026; pay at property. Re-checked 8 Dec.",
 "r": 9.5,
 "rs": 10,
 "rc": 44,
@@ -401,7 +325,7 @@ const LIST=[
 15.66208,
 73.71619
 ],
-"b": "2 bungalows · 1 double bed each · fan",
+"b": "3 bungalows · 1 queen bed each · fan only (6 sleeping spots for 5)",
 "ph": "Judge viewed Booking gallery: lovely Portuguese villa and lawn, but rooms are dated: stone walls, plain beds, old pink bathroom tiles.",
 "rv": "Google 4.9 on 43 reviews (Booking 9.5 on 44, Tripadvisor 4.8 on 86); a returning guest says the owners welcome you like family. Little crowd or cleanliness complaint found.",
 "pros": [
@@ -415,20 +339,19 @@ const LIST=[
 "Separate bungalows, no shared lounge"
 ],
 "img": [
-"img/mandrem_11.jpg"
+"img/mandrem_9.jpg"
 ],
 "pick": true,
-"j": "Cheapest real stay in the clean, quiet North: family-run garden bungalows near Mandrem beach.",
-"v": true
+"j": "Mandrem pick: the quiet, clean North beach. No Mandrem Airbnb fits 5 now. Free cancellation ends 10 Dec."
 },
 {
 "t": "airbnb",
 "z": "panjim",
 "n": "Vista Bellaire, Dona Paula",
 "a": "Dona Paula",
-"u": "https://www.airbnb.co.in/rooms/34401919?check_in=2026-12-24&check_out=2026-12-27&adults=4",
+"u": "https://www.airbnb.co.in/rooms/34401919?check_in=2026-12-24&check_out=2026-12-27&adults=5",
 "p": 33000,
-"pn": "Whole 2BR, 3 nights, all fees; re-checked 8 Dec",
+"pn": "Whole 2BR, 3 nights, 5 guests, same ₹33,000 as for 4 (no extra-guest fee shown); free cancel until 19 Dec",
 "r": 4.73,
 "rs": 5,
 "rc": 283,
@@ -436,7 +359,7 @@ const LIST=[
 15.4582,
 73.8142
 ],
-"b": "2BR · 2 beds · 2 bath (sleeps 6)",
+"b": "2BR · 1 queen + 1 king bed + 2 floor mattresses",
 "ph": "Viewed 4 photos: spotless polished marble floors, bright rooms with balcony and AC, full kitchen with hob and microwave. Decor is dated (peach walls, ornate Goan-style furniture, ceiling fans) but clean and spacious.",
 "rv": "Could not read individual reviews (modal did not render). Airbnb's summary says guests highlight a clean, comfortable stay and a responsive caretaker; 283 reviews at 4.73 is a strong track record. No beach crowd issue, it is a residential area opposite Manipal Hospital.",
 "pros": [
@@ -451,23 +374,24 @@ const LIST=[
 "Dated decor",
 "Miramar Beach 20 min walk; Miramar is a city beach, not a swim-and-chill beach",
 "Not walkable to nightlife, need a cab/scooter",
-"Next to a hospital, some road traffic"
+"Next to a hospital, some road traffic",
+"5th and 4th sleepers are on floor mattresses",
+"5th person sleeps on a floor mattress"
 ],
 "img": [
-"img/panjim_12.jpg"
+"img/panjim_10.jpg"
 ],
 "pick": true,
-"j": "Proven, roomy 2BR in a central spot, but it is a city base, not a beach holiday.",
-"v": true
+"j": "Panjim pick. Re-checked 8 Dec: ₹33,000 for 5. City base; 5th person on a floor mattress."
 },
 {
 "t": "airbnb",
 "z": "panjim",
 "n": "Casa Mirasu, Nerul",
 "a": "Nerul / Reis Magos (edge of Panjim, near Candolim)",
-"u": "https://www.airbnb.co.in/rooms/908538744521899548?check_in=2026-12-24&check_out=2026-12-27&adults=4",
-"p": 37204,
-"pn": "Entire flat, 3 nights, 4 guests, total shown on listing page. Above the 35k target, within the 40k stretch",
+"u": "https://www.airbnb.co.in/rooms/908538744521899548?check_in=2026-12-24&check_out=2026-12-27&adults=5",
+"p": 40648,
+"pn": "Entire flat, 3 nights, 5 guests (was 37,204 for 4). Above 40k, within 45k stretch",
 "r": 4.93,
 "rs": 5,
 "rc": 29,
@@ -475,7 +399,7 @@ const LIST=[
 15.5079,
 73.8028
 ],
-"b": "2BR · 2 king beds · 2 bath (sleeps 6)",
+"b": "2BR: 2 king beds + 3 floor mattresses (sleeps 6)",
 "ph": "Viewed 2 photos: modern, bright and tastefully styled (plants, textured fabrics, private tiled patio opening off the living room). Looks clean and much more current than typical Goa rentals.",
 "rv": "93% five-star, 5.0 cleanliness, accuracy, check-in and communication, 4.9 location and value. Guests praise hospitality, comfort and cleanliness; a recent review says the place matched the photos exactly. No complaints seen.",
 "pros": [
@@ -485,26 +409,27 @@ const LIST=[
 "Superhost, Guest Favourite"
 ],
 "cons": [
-"Rs 37.2k is above the 35k target",
+"₹37.2k is above the 35k target",
 "Only 29 reviews",
 "Beach needs a short drive, not walkable",
-"Location is Nerul, so more North-leaning than central Panjim"
+"Location is Nerul, so more North-leaning than central Panjim",
+"₹40.6k for 5; 3 sleepers on floor mattresses",
+"3rd–5th sleepers partly on floor mattresses (2 kings + 3 mattresses)"
 ],
 "img": [
-"img/panjim_13.jpg"
+"img/panjim_11.jpg"
 ],
 "pick": false,
-"j": "Prettiest flat in the whole shortlist, at ₹37k, near Candolim rather than Panjim.",
-"v": false
+"j": "Prettiest flat in the whole shortlist, at ₹37k, near Candolim rather than Panjim."
 },
 {
 "t": "hostel",
 "z": "panjim",
 "n": "Canto Hostel, Fontainhas",
 "a": "Panaji city centre (Fontainhas side)",
-"u": "https://www.booking.com/hotel/in/canto-hostel-amp-stays.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&no_rooms=1&selected_currency=INR",
-"p": 25668,
-"pn": "4 beds in 8-bed mixed AC dorm, 3 nights: Rs 24,288 (after discount) + Rs 1,380 taxes. Alternative: goSTOPS PLUS Goa Panaji (Fontainhas, 8.0/147 reviews) 4 dorm beds Rs 24,499 + 1,392 taxes = about 25,891, breakfast and lunch included",
+"u": "https://www.booking.com/hotel/in/canto-hostel-amp-stays.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&no_rooms=1&selected_currency=INR",
+"p": 32085,
+"pn": "5 beds in 8-bed mixed AC dorm, 3 nights: 30,360 + 1,725 tax (Genius, 8 Dec)",
 "r": 8.9,
 "rs": 10,
 "rc": 66,
@@ -512,7 +437,7 @@ const LIST=[
 15.4992105,
 73.8321979
 ],
-"b": "4 dorm beds in 8-bed mixed AC dorm (bunks), balcony and terrace",
+"b": "5 dorm beds in 8-bed mixed AC dorm",
 "ph": "Viewed 3 Google Maps photos: a lively Fontainhas street with colourful Portuguese-era houses outside, a stylish cafe counter, and a crisp white-linen bed. Looks clean and design-led; no clear shot of the dorm itself, so bunk layout unverified.",
 "rv": "Booking 8.9; guests describe it as super clean, well maintained, stylish and old-world, with friendly staff, great location (9.7) and spotless bathrooms. Kitchen and free parking available.",
 "pros": [
@@ -522,61 +447,23 @@ const LIST=[
 ],
 "cons": [
 "Shared 8-bed mixed dorm, so only 4 of 8 beds would be yours, with strangers in the rest",
-"Rs 25.7k for dorm beds is steep for a hostel (Christmas pricing)",
+"₹25.7k for dorm beds is steep for a hostel (Christmas pricing)",
 "Miramar Beach roughly 3 km away"
 ],
 "img": [
-"img/panjim_14.jpg"
+"img/panjim_12.jpg"
 ],
 "pick": false,
-"j": "Stylish, clean old-quarter hostel; great for walking Panjim, far from beaches.",
-"v": false
-},
-{
-"t": "hotel",
-"z": "panjim",
-"n": "Athome Comforts, Dona Paula",
-"a": "Dona Paula (Nagali Hills)",
-"u": "https://www.booking.com/hotel/in/home-b-amp-b-donapaula.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&no_rooms=2&selected_currency=INR",
-"p": 34776,
-"pn": "2 rooms (Superior Ground Floor Rs 33,120 shown for the pair incl. breakfast, + Rs 1,656 taxes) for 3 nights, 4 adults. Only 1 left of each room type at last check; free cancellation before 23 Dec",
-"r": 8.7,
-"rs": 10,
-"rc": 168,
-"ll": [
-15.4640463,
-73.815129
-],
-"b": "2 rooms (queen + double/twin), private bathrooms, AC, valley view",
-"ph": "Viewed 2 photos: a clean modern hillside building and a spacious, bright room with AC, king bed, kettle and desk, plain but tidy and not dated.",
-"rv": "Guests repeatedly praise big, clean rooms, courteous staff, valley/city views and good breakfast; one asked the property to keep up hygiene. Quiet neighbourhood off Panjim. Booking search card showed 8.9 but the property page shows 8.7 (168 reviews).",
-"pros": [
-"Breakfast included",
-"Spacious clean rooms with view",
-"Free parking, quiet area",
-"Free cancellation until 23 Dec",
-"Vainguinim beach about 15 min walk per property"
-],
-"cons": [
-"Rooms are not adjoining, 2 separate rooms rather than a shared flat",
-"Only 1 of each room left, may sell out",
-"Needs a car or scooter for everything"
-],
-"img": [
-"img/panjim_15.jpg"
-],
-"pick": false,
-"j": "Big clean rooms with breakfast, but you need a cab for everything.",
-"v": false
+"j": "Stylish, clean old-quarter hostel; great for walking Panjim, far from beaches."
 },
 {
 "t": "hotel",
 "z": "panjim",
 "n": "The Hawaii Comforts",
 "a": "Dona Paula",
-"u": "https://www.booking.com/hotel/in/the-hawaii-comforts.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&no_rooms=2&selected_currency=INR",
-"p": 33516,
-"pn": "2 rooms (Classic Village View queen + Standard Ground Floor king) x 3 nights: Rs 31,920 + 1,596 taxes, from Booking search card; the property page returned 502 so not re-verified on the page itself. Free cancellation.",
+"u": "https://www.booking.com/hotel/in/the-hawaii-comforts.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&no_rooms=2&selected_currency=INR",
+"p": 43154,
+"pn": "2 rooms for 5: Luxury Room with Balcony (sleeps 3, 22,572 + 4,063 tax) + Classic Village View queen (15,732 + 787 tax), approx. from Booking's per-room breakdown; 3 rooms would be ~50k. Above 40k, flag",
 "r": 4.2,
 "rs": 5,
 "rc": 1700,
@@ -584,7 +471,7 @@ const LIST=[
 15.4554643,
 73.8042073
 ],
-"b": "2 rooms (1 queen, 1 king), AC, private bath; outdoor pool, restaurant",
+"b": "2 rooms: twin+king (3 pax) and queen (2 pax), AC",
 "ph": "Viewed 3 photos: a blue four-storey building with Goan-style balconies, a neat AC room with tidy white bedding and desk, and a street view showing a restaurant on the ground floor. Clean and modern-ish, but cars parked at the front and a plain urban setting.",
 "rv": "Google 4.2/5 from 1.7K reviews (Booking 8.0): comfortable beds, nice staff, spacious rooms. Cheaper, mid-range option; no crowd issues, it is a residential/urban part of Dona Paula.",
 "pros": [
@@ -595,95 +482,24 @@ const LIST=[
 "cons": [
 "Rooms not adjoining",
 "Price taken from search card only (page 502)",
-"Central-ish but needs a car or scooter"
+"Central-ish but needs a car or scooter",
+"₹43k for 5, flag as stretch",
+"Price assembled from room breakdown, medium confidence"
 ],
 "img": [
-"img/panjim_16.jpg"
+"img/panjim_13.jpg"
 ],
 "pick": false,
-"j": "Cheap with a pool, plain urban hotel.",
-"v": false
-},
-{
-"t": "airbnb",
-"z": "colva",
-"n": "Hideaway by Akaya, Varca",
-"a": "Varca",
-"u": "https://www.airbnb.co.in/rooms/830287381533381464?check_in=2026-12-24&check_out=2026-12-27&adults=4",
-"p": 30568,
-"pn": "Whole 2BR, 3 nights, all fees; re-checked 8 Dec",
-"r": 4.84,
-"rs": 5,
-"rc": 159,
-"ll": [
-15.223,
-73.944
-],
-"b": "2BR · 2 queen beds + sofa bed · 1 bath (shared)",
-"ph": "Clean, modern, bright with tile floors, AC, balcony and tidy kitchen; looks well kept and matches description.",
-"rv": "86% 5-star; cleanliness (50 mentions), hospitality and location praised; gated complex with security. Beach ~25 min walk per listing.",
-"pros": [
-"2 queen beds in separate AC bedrooms",
-"Superhost, 159 reviews",
-"Gated, 24/7 security, parking"
-],
-"cons": [
-"Beach 25 min walk",
-"Only 1 bathroom",
-"2nd floor no lift, no pool",
-"Visitors not allowed"
-],
-"img": [
-"img/colva_17.jpg"
-],
-"pick": true,
-"j": "Clean, gated 2BR with proper beds for four, 20 min from Madgaon station.",
-"v": true
-},
-{
-"t": "airbnb",
-"z": "colva",
-"n": "HiddenGem 2BHK, Varca",
-"a": "Varca",
-"u": "https://www.airbnb.co.in/rooms/652130557719962727?check_in=2026-12-24&check_out=2026-12-27&adults=4",
-"p": 24159,
-"pn": "3 nights, 4 guests, incl. all fees as shown; free cancellation before 19 Dec",
-"r": 4.8,
-"rs": 5,
-"rc": 91,
-"ll": [
-15.203,
-73.936
-],
-"b": "2BR · 1 queen + floor mattress · 1.5 bath · 2nd floor, no lift",
-"ph": "Newly renovated (Sep 2026), bright, colourful and clean; spacious balcony with palm views, but kitchen looks a bit dated/basic and bedding is thin (1 queen bed + floor mattress for 4).",
-"rv": "87% 5-star; guests praise beach 5-10 min walk, hospitality, cleanliness, peaceful. Not a party area; no public transport, need own vehicle.",
-"pros": [
-"Cheapest verified 2BHK in area",
-"Quiet clean Zalor/Varca beach",
-"Superhost, kitchen, washer, wifi 150Mbps"
-],
-"cons": [
-"Only 1 queen bed + floor mattress for 4 adults",
-"2nd floor, no lift",
-"Need a vehicle; no nightlife nearby",
-"No smoke alarm"
-],
-"img": [
-"img/colva_18.jpg"
-],
-"pick": false,
-"j": "Cheaper and nearer the beach, but one queen bed plus a floor mattress for four adults.",
-"v": false
+"j": "Cheap with a pool, plain urban hotel."
 },
 {
 "t": "hostel",
 "z": "colva",
 "n": "City Stay Dorm, Margao",
 "a": "Margao (Madgaon), ~1.2 km from Madgaon station; ~6 km from Colva/Benaulim beaches",
-"u": "https://www.booking.com/hotel/in/city-stay-deluxe-ac-dormitory.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&no_rooms=1&selected_currency=INR",
-"p": 13608,
-"pn": "4 beds in 10-bed mixed AC dorm x 3 nights: 12,960 (10% Genius-discounted) + 648 taxes; list 14,400; free cancellation, pay at property. Only 4 beds left in male dorm too",
+"u": "https://www.booking.com/hotel/in/city-stay-deluxe-ac-dormitory.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&no_rooms=1&selected_currency=INR",
+"p": 17010,
+"pn": "5 beds in 10-bed mixed AC dorm x 3 nights: 16,200 (Genius 10% off) + 810 taxes; free cancellation",
 "r": 6.9,
 "rs": 10,
 "rc": 75,
@@ -705,20 +521,19 @@ const LIST=[
 "In Margao town, needs a cab/scooter to the beach (~6 km)"
 ],
 "img": [
-"img/colva_19.jpg"
+"img/colva_14.jpg"
 ],
 "pick": false,
-"j": "Only hostel found; a 6.9-rated town dorm, so treat as last resort.",
-"v": false
+"j": "Unchanged apart from 5 beds; still a 6.9-rated town dorm 6 km from the beach."
 },
 {
 "t": "hotel",
 "z": "colva",
 "n": "'O' Palmar Beach Cottages, Benaulim",
 "a": "Benaulim",
-"u": "https://www.booking.com/hotel/in/39-o-39-palmar-beach-cottages-benaulim.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&selected_currency=INR&no_rooms=2",
-"p": 10044,
-"pn": "2 × Deluxe twin room (sea view), 3 nights: 2 × (4,752 + 270 tax), signed-in Genius price; 30 m² balcony rooms ~12.6k",
+"u": "https://www.booking.com/hotel/in/39-o-39-palmar-beach-cottages-benaulim.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&selected_currency=INR&no_rooms=2",
+"p": 11300,
+"pn": "1 triple room (max 3, 5,940+338 tax) + 1 twin room (4,752+270 tax), 3 nights, Genius. Page also mentions extra bed ₹500/person/night but says extra beds unavailable, so triple room used. Confirm with property.",
 "r": 8.0,
 "rs": 10,
 "rc": 229,
@@ -740,92 +555,19 @@ const LIST=[
 "Veg-only restaurant"
 ],
 "img": [
-"img/colva_20.jpg"
+"img/colva_15.jpg"
 ],
 "pick": false,
-"j": "Absurd value: beachfront twin rooms for about ₹10k total; basic but clean.",
-"v": true
-},
-{
-"t": "hotel",
-"z": "colva",
-"n": "Velha by the Beach, Benaulim",
-"a": "Benaulim",
-"u": "https://www.booking.com/hotel/in/velha-by-the-beach-goa.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&no_rooms=2&selected_currency=INR",
-"p": 38821,
-"pn": "2BR/2 bath entire apartment 3 nights: 30,357 + 8,464 taxes; non-refundable. Over core budget, within 40k flag",
-"r": 9.4,
-"rs": 10,
-"rc": 12,
-"ll": [
-15.256832,
-73.9301038
-],
-"b": "2BR apartment 69 sqm · 2 queen beds · 2 bath · pool",
-"ph": "Google Maps photos (listed there as 'The Beach Goa', 4.3 on Google, 79 reviews) show a clean, well-kept low-rise complex with lawns, palms and balconies; exterior is dated 90s Goan style and room interiors were not seen. Coordinates are Google's pin for the same name.",
-"rv": "Only 12 reviews but 9.2 cleanliness; 1-3 min walk to Benaulim beach, pool, balcony; one guest says old exterior but renovated inside.",
-"pros": [
-"3 min to beach",
-"Pool",
-"2 bath, 2 queen beds"
-],
-"cons": [
-"Non-refundable",
-"Few reviews",
-"~38.8k with taxes",
-"Has bar/nightclub/DJ listed, may be noisy"
-],
-"img": [
-"img/colva_21.jpg"
-],
-"pick": false,
-"j": "2BR with pool 3 min from the sand, but non-refundable and only 12 reviews.",
-"v": false
-},
-{
-"t": "airbnb",
-"z": "palolem",
-"n": "Talpona Beach 2BHK Duplex",
-"a": "Talpona, Canacona (south of Patnem)",
-"u": "https://www.airbnb.co.in/rooms/1166533966234321859?check_in=2026-12-24&check_out=2026-12-27&adults=4",
-"p": 34500,
-"pn": "Whole 2BR duplex, 3 nights, all fees (discounted from ₹44k); re-checked 8 Dec",
-"r": 4.82,
-"rs": 5,
-"rc": 149,
-"ll": [
-14.978,
-74.044
-],
-"b": "2BR · 2 beds · 2 bath (sleeps 5), duplex with balcony",
-"ph": "Viewed 3 photos: bright, clean white-marble floors, solid wood beds with fresh linen, big balcony doors to greenery, tidy kitchenette with water purifier. Slightly dated carved wooden furniture but clean and well lit.",
-"rv": "Cleanliness mentioned 43 times, beach 54: guests call it spotless, quiet, smooth check-in, helpful hosts. One recent 3-star: back door would not close and check-in was late. Quiet southern end, no crowd complaints.",
-"pros": [
-"Real whole 2BR, 2 baths",
-"Talpona beach 5 min walk, quiet and clean",
-"149 reviews, strong cleanliness",
-"Free cancellation"
-],
-"cons": [
-"Talpona is 4-5 km south of busy Palolem (needs scooter for nightlife)",
-"Occasional maintenance niggles",
-"Price near top of budget"
-],
-"img": [
-"img/palolem_22.jpg"
-],
-"pick": true,
-"j": "Whole 2BR, 2 baths, 5 min to an empty clean beach, Palolem nightlife 10 min by scooter.",
-"v": true
+"j": "Still absurd value for 5 (~₹11.3k), but triple-room occupancy should be confirmed with the cottage. Not re-checked by judge for 5."
 },
 {
 "t": "airbnb",
 "z": "palolem",
 "n": "Horizon Retreat, Chauri",
 "a": "Chauri (Palolem/Patnem, Canacona)",
-"u": "https://www.airbnb.co.in/rooms/1612942459584139048?check_in=2026-12-24&check_out=2026-12-27&adults=4",
+"u": "https://www.airbnb.co.in/rooms/1612942459584139048?check_in=2026-12-24&check_out=2026-12-27&adults=5",
 "p": 33000,
-"pn": "Whole 2BHK, 3 nights, shown as ₹33,000 on listing page for 24-27 Dec, 4 guests (price breakdown not expanded); free cancellation before 23 Dec Lat/lng are Airbnb's approximate pin, not Google Maps.",
+"pn": "Whole 2BHK, 5 guests, 3 nights, ₹33,000 shown, available; no extra-guest fee shown",
 "r": 4.87,
 "rs": 5,
 "rc": 38,
@@ -833,9 +575,9 @@ const LIST=[
 15.0096,
 74.0482
 ],
-"b": "2BR · 2 beds · 2 bath (sleeps 5)",
+"b": "2BR · 2 beds only (no breakdown listed) · 2 bath · max 5 guests",
 "ph": "Viewed 3 photos: brand-new looking flat, glossy marble floors, clean white walls, big windows, AC bedroom, balcony with hill view. Modern and bright but somewhat bare/generic, and the balcony looks onto neighbouring apartment blocks, not sea.",
-"rv": "Praised for spaciousness, hospitality (Superhost), value 4.9. One recent (Oct 2026) 3-star review complained of unclean bathroom with cobwebs, weak shower pressure and missing microwave; cleanliness sub-score 4.8. No crowd complaints (inland, quiet).",
+"rv": "4.87 from 38; cleanliness 4.8. Most guests praise space and value, but an Oct 2026 3-star review reports a dirty bathroom (cobwebs, insects) and weak shower pressure. Airbnb says Patnem/Rajbag beaches are about a 30-min walk.",
 "pros": [
 "Within budget",
 "Available on dates, free cancellation",
@@ -844,25 +586,28 @@ const LIST=[
 "Away from Palolem crowds"
 ],
 "cons": [
-"Not near beach, about 30 min walk or needs scooter",
-"One recent cleanliness/maintenance complaint",
-"Apartment-block surroundings"
+"Not near beach, about 2 km to Patnem, needs scooter",
+"Only 2 beds listed for 5 adults: ask host about extra mattresses before booking",
+"One recent cleanliness complaint",
+"Apartment-block surroundings",
+"Only 2 beds listed: someone needs a mattress (ask host)",
+"~30-min walk to Patnem beach",
+"Recent review flags a dirty bathroom"
 ],
 "img": [
-"img/palolem_23.jpg"
+"img/palolem_16.jpg"
 ],
 "pick": false,
-"j": "New, roomy backup flat, but inland among apartment blocks.",
-"v": false
+"j": "Cheapest Palolem-area flat at ₹33k, re-checked 8 Dec, but it lists only 2 beds for 5 guests: ask the host about a mattress before booking."
 },
 {
 "t": "hostel",
 "z": "palolem",
 "n": "Mitra Palolem",
 "a": "Palolem",
-"u": "https://www.booking.com/hotel/in/mitra-palolem.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&selected_currency=INR&no_rooms=1",
-"p": 28443,
-"pn": "4 beds in 10-bed mixed AC dorm: 4 × 6,729 + ~1,528 tax, signed-in Genius price on 8 Dec",
+"u": "https://www.booking.com/hotel/in/mitra-palolem.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&selected_currency=INR&no_rooms=1",
+"p": 35554,
+"pn": "5 beds in 10-bed mixed AC dorm: 5 x 6,729 = 33,644 + approx 1,910 taxes (tax estimated from 4-bed quote at 382/bed). Free cancellation to 17 Dec.",
 "r": 9.1,
 "rs": 10,
 "rc": 363,
@@ -870,7 +615,7 @@ const LIST=[
 15.00971,
 74.02949
 ],
-"b": "4 dorm beds (10-bed mixed AC dorm, private bathroom listed)",
+"b": "5 beds in 10-bed mixed AC dorm (bunks)",
 "ph": "Judge viewed Booking gallery: party/group shots, warm textured walls, a decent private room and dim bunk dorms with curtains.",
 "rv": "Cleanliness 9.4/10, location 9.5 for groups, staff praised (reception named in reviews). Not read in depth; no crowd complaint surfaced in what I saw. Google 4.8/5 (254 reviews).",
 "pros": [
@@ -885,80 +630,182 @@ const LIST=[
 "Palolem beach busy at Christmas"
 ],
 "img": [
-"img/palolem_24.jpg"
+"img/palolem_17.jpg"
 ],
 "pick": false,
-"j": "Fun, clean social hostel 5 min from the beach; 10-bed dorms are cramped.",
-"v": true
+"j": "Re-checked 8 Dec: 10-bed dorm beds ₹6,729 each (Genius) still open; 5 beds ~₹35.6k incl. estimated tax. Beds may be split across two dorm room types."
 },
 {
 "t": "hotel",
 "z": "palolem",
-"n": "Yoga Culture Palolem",
-"a": "Palolem (behind beach restaurant row)",
-"u": "https://www.booking.com/hotel/in/yogatree-palolem.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&selected_currency=INR&no_rooms=2",
-"p": 30690,
-"pn": "2 × Double Room with Balcony, 3 nights: ₹29,040 + ₹1,650 taxes; free cancellation before 17 Dec; only 2 rooms left at check time",
-"r": 8.7,
+"n": "Khaama Kethna Eco Village, Agonda",
+"a": "Agonda (Gurawal), ~9 km north of Palolem",
+"u": "https://www.booking.com/hotel/in/khaama-kethna-retreat-centre.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&no_rooms=2&selected_currency=INR",
+"p": 39720,
+"pn": "Booking, 5 adults: quadruple room with shared bath (non-refundable) + 1 dorm bed; ₹39,720 total shown in search. Opened 8 Dec.",
+"r": 8.4,
 "rs": 10,
-"rc": 177,
+"rc": 47,
 "ll": [
-15.01239,
-74.01877
+15.0373,
+74.0029
 ],
-"b": "2 double rooms (garden/courtyard view, patio, ensuite; no AC listed)",
-"ph": "Judge viewed Booking gallery: thatched wooden huts on stilts with porches, very basic bathrooms, yoga deck; rustic, not polished.",
-"rv": "Booking staff 9.3, cleanliness 8.5, facilities 8.0. Guests: peaceful jungle oasis just off the beach, very quiet, friendly host Ruban, good value. Google 4.8/5 (229). Facilities are simple; no AC listed on this room type.",
+"b": "Quadruple room (2 full or 4 twin beds, shared bathroom) + 1 bed in a 4-bed mixed dorm",
+"ph": "Judge viewed the gallery: rustic thatch-and-laterite eco huts in jungle, mosquito-net beds, rocking chairs on a verandah. Charming but basic.",
+"rv": "Booking 8.4 (47): staff 8.9, facilities 8.5, cleanliness 8.3. Guests like the quiet, nature and the social vibe; it is simple and secluded.",
 "pros": [
-"Cheapest solid option, about ₹30.7k",
-"Very close to Palolem Beach yet quiet",
-"Google 4.8 (229), Booking 8.7 (177)"
+"Peaceful jungle eco-village",
+"Agonda beach is quiet and clean",
+"Social, good for a group"
 ],
 "cons": [
-"Rustic huts, no AC",
-"Basic bathrooms",
-"Only 2 rooms left"
+"Shared bathroom",
+"5th person in a dorm with strangers",
+"Not in Palolem; 2-star, rustic",
+"Non-refundable"
 ],
-"img": [],
+"img": [
+"img/palolem_18.jpg"
+],
 "pick": false,
-"j": "Cheapest stay steps from Palolem beach, but rustic wooden huts with no AC.",
-"v": true
+"j": "Verified: it is in Agonda, not Palolem, and is a rustic eco-village with shared baths. Budget fallback only."
+},
+{
+"t": "airbnb",
+"z": "palolem",
+"n": "The Cider Goa C•Luxe 2BHK",
+"a": "Canacona hills (inland), ~8.6 km / 14-min drive to Palolem & Patnem",
+"u": "https://www.airbnb.co.in/rooms/1051963369998100767?check_in=2026-12-24&check_out=2026-12-27&adults=5",
+"p": 44100,
+"pn": "Whole 2BHK, 3 nights, all fees, 5 adults. Checked 8 Dec. At the ~₹45k ceiling.",
+"r": 4.81,
+"rs": 5,
+"rc": 126,
+"ll": [
+14.9883,
+74.1006
+],
+"b": "2BR · 3 real beds (2 queen + 1 small double) + 1 sofa bed · 2 bath · sleeps 8",
+"ph": "Judge viewed the photo grid: bright, clean, tiled flat with homely traditional décor (red curtains, patterned sofa, rugs) and a balcony over palms and cashew plantations. Spacious; a bit old-fashioned.",
+"rv": "4.81 from 126, cleanliness 4.8. Guests praise the space, cleanliness and helpful host; a June 2026 review reports a leaking AC and broken balcony lock, fixed after a push.",
+"pros": [
+"All 5 on real beds (3 beds + sofa bed)",
+"AC, washer, parking, 2 bathrooms",
+"126 reviews, 4.81"
+],
+"cons": [
+"Inland: 14-min drive to the beach, need scooters/cab",
+"₹44.1k, at the budget ceiling",
+"Some maintenance complaints"
+],
+"img": [
+"img/palolem_19.jpg"
+],
+"pick": true,
+"j": "Palolem pick for 5. The only well-reviewed Palolem-area flat under ₹45k with beds for everyone; sister units Cider 5 (₹44.8k, 2 doubles + sofa bed) and Cider D (₹45.45k, 3 beds + sofa) are in the same building."
 },
 {
 "t": "hotel",
 "z": "palolem",
-"n": "The Palm House, Talpona",
-"a": "Talpona/Canacona (south of Patnem)",
-"u": "https://www.booking.com/hotel/in/the-palm-house-canacona.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=4&selected_currency=INR&no_rooms=2",
-"p": 40176,
-"pn": "2 × Double Room with Balcony (AC), 3 nights: ₹38,016 + ₹2,160 taxes; breakfast included; 2 rooms left at time of check. About ₹40k, flagged as top of budget.",
-"r": 9.5,
+"n": "Thyme Guests House",
+"a": "Palolem main street, ~300 m from the beach",
+"u": "https://www.booking.com/hotel/in/thyme-guests-house.html?checkin=2026-12-24&checkout=2026-12-27&group_adults=5&no_rooms=3&group_children=0",
+"p": 50181,
+"pn": "3 Deluxe Double/Twin rooms (max 2 each) x 3 nights: 3 x (15,930 + 797 tax). Free cancellation. Checked 8 Dec.",
+"r": 8.8,
 "rs": 10,
-"rc": 20,
+"rc": 29,
 "ll": [
-14.99392,
-74.04202
+15.013,
+74.0232
 ],
-"b": "2 double rooms (28 m², AC, balcony, private bath)",
-"ph": "Judge viewed Booking gallery: tasteful boho rooms, macramé, wood furniture, bright marble bathroom, balcony; looks new and very clean.",
-"rv": "Guests (mostly foreign) love friendly staff, cafe food, newly renovated spacious well-lit rooms, quiet beaches nearby. Only 20 reviews and recently renovated.",
+"b": "3 rooms · 1 queen bed each · AC, private bath",
+"ph": "Judge viewed the gallery: plain teal-painted guesthouse, simple rooms, clean modern-tiled bathrooms; functional, not charming.",
+"rv": "Booking 8.8 (29): cleanliness 9.0, staff 9.3. Guests love the location on the restaurant street, a minute from the beach, with big rooms and hot water.",
 "pros": [
-"Breakfast included",
-"Newly renovated, rated 9.5",
-"Quiet area, not crowded",
-"Cafe on site"
+"1-min walk to Palolem beach",
+"AC, private bathrooms, free cancellation",
+"Cleanliness 9.0"
 ],
 "cons": [
-"₹40.2k, at the ceiling",
-"Only 20 reviews",
-"2.7 km from Palolem"
+"About ₹50k, over the ₹45k cap",
+"Basic guesthouse look",
+"Main-street noise likely at Christmas"
 ],
-"img": [],
+"img": [
+"img/palolem_20.jpg"
+],
 "pick": false,
-"j": "Lovely boho rooms with breakfast near quiet Talpona, but ₹40k for two doubles.",
-"v": true
+"j": "Replaces Khaama Kethna as the real Palolem hotel option: right on the beach strip, but 3 rooms push it past budget."
+},
+{
+"t": "airbnb",
+"z": "colva",
+"n": "Coastal Bliss Luxury 2BHK, Varca",
+"a": "Varca, short walk to Varca beach",
+"u": "https://www.airbnb.co.in/rooms/41095436?check_in=2026-12-24&check_out=2026-12-27&adults=5",
+"p": 36244,
+"pn": "Whole 2BHK, 3 nights, all fees, 5 adults. Checked 8 Dec.",
+"r": 4.8,
+"rs": 5,
+"rc": 136,
+"ll": [
+15.2265,
+73.9345
+],
+"b": "2BR · 3 real beds (1 king + 2 single) + sofa bed + floor mattress · 2 bath · sleeps 8",
+"ph": "Judge viewed the photo grid: big bedroom with carved wooden king bed and AC, balcony over palms, a clean blue pool, plain clean white bathroom. Bright and well kept, slightly dated furniture.",
+"rv": "Guest favourite, 4.8 from 136, cleanliness 4.7. Recent reviews: spotless, spacious, great balcony, quiet complex, walkable to Varca beach, very responsive host (Eric).",
+"pros": [
+"All 5 on real beds or sofa bed",
+"Pool, 2 bathrooms, AC",
+"Quiet, clean Varca beach on foot",
+"About 25 min to Madgaon station"
+],
+"cons": [
+"Sleepy area at night",
+"Older resort-style building"
+],
+"img": [
+"img/colva_21.jpg"
+],
+"pick": true,
+"j": "Best stay found for 5 at this date: verified beds, pool, walk to a clean beach, ₹36.2k."
+},
+{
+"t": "airbnb",
+"z": "colva",
+"n": "Coastal Haven Luxury 2BHK, Varca",
+"a": "Varca, short walk to Varca beach",
+"u": "https://www.airbnb.co.in/rooms/1049789584337115602?check_in=2026-12-24&check_out=2026-12-27&adults=5",
+"p": 37893,
+"pn": "Whole 2BHK, 3 nights, all fees, 5 adults. Checked 8 Dec.",
+"r": 4.87,
+"rs": 5,
+"rc": 45,
+"ll": [
+15.2221,
+73.9443
+],
+"b": "2BR · 3 real beds (1 double + 2 single) + sofa bed (+ floor mattresses) · 2 bath",
+"ph": "Judge viewed the photo grid: wooden double bed with floral linen and AC, plain clean bathroom, garden path to the pool block, small living room with balcony. Tidy, older building.",
+"rv": "Guest favourite, 4.87 from 45. Guests say the building is older but very well maintained and clean, near Varca beach, host responsive.",
+"pros": [
+"Beds for all 5",
+"Pool, 2 bathrooms",
+"Same good host as Coastal Bliss"
+],
+"cons": [
+"Older building",
+"Same host/complex as Coastal Bliss, so little extra choice"
+],
+"img": [
+"img/colva_22.jpg"
+],
+"pick": false,
+"j": "Back-up to Coastal Bliss at ₹37.9k with the same beach and pool."
 }
 ];
-const ZONE_NOTES=[{"k": "palolem", "rank": 1, "why": "Cleanest, prettiest beaches in Goa with enough nightlife; Talpona/Patnem stay quiet. About 1 hr cab to Madgaon for the train."}, {"k": "colva", "rank": 2, "why": "Clean, quiet Varca/Benaulim sands, cheapest stays, 20 min to Madgaon. Fewer things to do at night."}, {"k": "mandrem", "rank": 3, "why": "Best North option: clean, calm beaches with North vibes nearby. Thivim is 30 min, but Panjim/South sights are far."}, {"k": "panjim", "rank": 4, "why": "Central to everything and to Karmali, but it is a city; you commute to every beach."}, {"k": "anjuna", "rank": 5, "why": "Good stays in leafy Assagao, but Anjuna/Vagator beaches are the crowded party belt."}, {"k": "calangute", "rank": 6, "why": "Exactly the dirty, packed strip your friends warned about, worst at Christmas."}];
-const VERDICT="<p><b>Go South, and base yourselves in Palolem.</b> Your friends are right about North Goa: Calangute, Baga and Anjuna at Christmas are packed and grubby. Palolem, Patnem and Talpona are the cleanest, prettiest beaches in Goa, and still have beach shacks, music and silent-disco nights.</p><p><b>Book the Talpona Beach 2BHK Duplex (₹34.5k).</b> It is a whole 2-bedroom, 2-bath flat 5 minutes from an empty beach, rated 4.82 from 149 reviews, with free cancellation until 23 Dec. Rent two scooters and Palolem is 10 minutes away.</p><p><b>Cheaper or closer to the train? Pick Varca/Benaulim.</b> Hideaway by Akaya (₹30.6k) is 20 minutes from Madgaon. If money matters most, 'O' Palmar Beach Cottages gives you beachfront rooms for about ₹10k total.</p><p><b>If the North fans won't budge, choose Mandrem, not Calangute or Anjuna.</b> Avalon Inn (₹24.7k) is quiet and clean, but the rooms are dated and fan-only. Take a day trip to Fort Aguada or Chapora instead of sleeping there.</p><p><b>Train day:</b> check out at 11, spend the afternoon at Palolem or Cabo de Rama, and leave by 4 pm for Madgaon (about 1 hr). Book soon: prices on 8 Dec are already near peak.</p>";
-const STAMP="Researched 8 Dec 2026 by 6 research agents + 1 judge, using Airbnb, Booking.com and Google. Booking prices are member (Genius) prices where shown; public prices can be higher. Prices change fast at Christmas, so book soon.";
+const ZONE_NOTES=[{"k": "colva", "rank": 1, "why": "Now the best bet for 5: clean, quiet Varca/Benaulim beaches, verified flats that sleep 5 on real beds for about ₹36k, and 20–25 min to Madgaon for the train."}, {"k": "palolem", "rank": 2, "why": "Prettiest beaches in Goa, but at this date nothing near the sand sleeps 5 under ₹45k; the pick is inland (14-min drive) at ₹44.1k."}, {"k": "mandrem", "rank": 3, "why": "Cleanest, calmest North beach. Only Avalon Inn bungalows (₹37k, fan only) work for 5; no Airbnb fits."}, {"k": "panjim", "rank": 4, "why": "Central and cheap-ish (₹33k), but a city base with floor mattresses; you commute to every beach."}, {"k": "anjuna", "rank": 5, "why": "Nice flats in leafy Assagao, but Anjuna/Vagator beaches are the crowded party belt."}, {"k": "calangute", "rank": 6, "why": "The dirty, packed strip your friends warned about, worst at Christmas, even if Snug 3BR is a good flat."}];
+const VERDICT="<p><b>Still go South, but switch to Varca (Colva zone).</b> Your friends are right about Calangute, Baga and Anjuna at Christmas. Varca and Benaulim beaches are wide, clean and quiet, and Madgaon station is 20–25 minutes away for the Sunday train.</p><p><b>Book Coastal Bliss, Varca (₹36.2k for 5).</b> A 2BHK with a king, two singles and a sofa bed, so nobody sleeps on the floor. It has a pool and 2 bathrooms, a short walk to the beach, and 4.8 from 136 reviews. Coastal Haven next door (₹37.9k) is the back-up.</p><p><b>Palolem is now hard for 5.</b> The Talpona duplex is gone. The only good flat with beds for 5 is The Cider C•Luxe (₹44.1k), 14 minutes inland by road. Horizon Retreat (₹33k) lists only 2 beds. Beach-strip rooms like Thyme cost about ₹50k for 3 rooms. Stay in Varca and do a Palolem day trip instead (about 1 hr).</p><p><b>If the group insists on North, choose Mandrem.</b> Avalon Inn has 3 fan bungalows for ₹37k, with free cancellation only until 10 Dec. In the party belt, Snug 3BR, Arpora (₹36.7k) is the one flat with real beds for 5.</p><p><b>Book this week.</b> Most well-rated 5-guest places are already gone for 24–27 Dec, and the rest are near peak prices.</p>";
+const STAMP="Researched 8 Dec 2026 for 5 adults by 9 research agents + an Opus judge, using Airbnb, Booking.com and Google. Booking prices are member (Genius) prices where shown; public prices can be higher. Christmas stock is disappearing fast, so book soon.";
