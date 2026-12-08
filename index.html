@@ -67,6 +67,35 @@ td.num{text-align:right;white-space:nowrap}
 .leaflet-popup-content h3{font:600 15px var(--display);margin:0 0 4px}
 .leaflet-popup-content a{color:#0b7a62;font-weight:600}
 .tag{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:999px;color:#fff;margin-bottom:6px}
+/* listings */
+:root{--airbnb:#e0475b;--hotel:#6741d9;--hostel:#0b7a62}
+.pill.airbnb{border-color:var(--airbnb)} .pill.hotel{border-color:var(--hotel)} .pill.hostel{border-color:var(--hostel)}
+.pill.pick.airbnb{background:var(--airbnb);color:#fff} .pill.pick.hotel{background:var(--hotel);color:#fff} .pill.pick.hostel{background:var(--hostel);color:#fff}
+.t-airbnb{background:var(--airbnb)} .t-hotel{background:var(--hotel)} .t-hostel{background:var(--hostel)} .pickt{background:#13232b}
+.area{border-top:1px solid var(--line);padding:12px 0 4px}
+.ahead{all:unset;cursor:pointer;display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;margin-bottom:8px}
+.ahead .n{font:800 18px var(--display);color:var(--zone)}
+.ahead b{font:600 15px var(--display)}
+.why{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.side{font-size:11px;font-weight:600;padding:1px 6px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-left:4px}
+.card{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.card:last-child{border-bottom:0}
+.card.is-pick{background:color-mix(in srgb,var(--should) 10%,transparent);border-radius:8px;padding:10px 6px}
+.thumb{all:unset;cursor:pointer;width:96px;height:96px;border-radius:8px;overflow:hidden;background:var(--line)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.ctop{display:flex;gap:4px;flex-wrap:wrap}
+.ctop .tag{margin-bottom:2px}
+.cname{display:block;font-weight:600;line-height:1.3}
+.cmeta{font-size:12px;color:var(--muted)} .cmeta .price{color:var(--ink)}
+.jn{margin:4px 0;font-size:12.5px}
+.pc{margin:4px 0;padding:0;list-style:none;font-size:12px}
+.pc li::before{content:"+ ";color:var(--hostel);font-weight:700} .pc li.con::before{content:"– ";color:var(--must)}
+details{font-size:12px;color:var(--muted)} details p{margin:4px 0} summary{cursor:pointer}
+.go{font-size:13px;font-weight:600;color:var(--airbnb);text-decoration:none}
+.card[data-t="hotel"] .go{color:var(--hotel)} .card[data-t="hostel"] .go{color:var(--hostel)}
+.verdict{font-size:13.5px} .verdict p{margin:0 0 8px}
+.pop-img{width:100%;height:130px;object-fit:cover;border-radius:6px;margin-bottom:6px;display:block}
+.leaflet-popup-content .jn{color:#13232b}
 @media (max-width:860px){
   .app{grid-template-columns:1fr;grid-template-rows:62vh auto;height:auto}
   aside{border-left:0;border-top:1px solid var(--line);overflow:visible;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -79,14 +108,13 @@ td.num{text-align:right;white-space:nowrap}
   <div id="map" role="region" aria-label="Map of Goa"></div>
   <aside>
     <header>
-      <h1>Goa, 25–30 Dec</h1>
-      <p class="sub">4 guests · 3 nights · Airbnb 2+ bedrooms, ₹16k–35k total incl. fees. 31 Dec–3 Jan blocked for the house move.</p>
+      <h1>Goa, 24–27 Dec</h1>
+      <p class="sub">4 people · 3 nights (24, 25, 26 Dec) · check in Thu 24 morning, check out Sun 27 by 11, train back to Bangalore that evening.</p>
     </header>
 
-    <section>
-      <h2>Check-in window</h2>
-      <div class="chips" id="windows"></div>
-      <p class="note" style="margin:8px 0 0">Price pins on the map switch to the chosen dates. Homes with no price for a window didn't show up in that search's top results.</p>
+    <section id="verdict-sec" hidden>
+      <h2>North or South? The verdict</h2>
+      <div id="verdict" class="verdict"></div>
     </section>
 
     <section>
@@ -100,48 +128,37 @@ td.num{text-align:right;white-space:nowrap}
         <span><i class="dot" style="background:var(--must)"></i>Must visit</span>
         <span><i class="dot" style="background:var(--should)"></i>Should visit</span>
         <span><i class="dot" style="background:var(--skip)"></i>Hidden gem / skip</span>
-        <span><i class="sw"></i>Find your Airbnb here</span>
-        <span><i class="pill" style="transform:none">₹28k</i>Airbnb, 3-night total</span>
+        <span><i class="sw"></i>Stay area</span>
+        <span><i class="pill airbnb" style="transform:none">₹28k</i>Airbnb</span>
+        <span><i class="pill hotel" style="transform:none">₹28k</i>Hotel</span>
+        <span><i class="pill hostel" style="transform:none">₹9k</i>Hostel</span>
         <span><i class="ln"></i>Suggested route</span>
       </div>
+      <p class="note" style="margin:8px 0 0">Prices are the total for all 4 people for 3 nights, as shown on the site with these dates. ★ marks the judge's pick in each area.</p>
     </section>
 
     <section>
-      <h2>Where to stay, ranked</h2>
-      <div class="zone-rank" id="zones"></div>
+      <h2>Areas and places to stay</h2>
+      <div class="chips" id="types" style="margin-bottom:10px"></div>
+      <div id="areas"></div>
     </section>
 
     <section>
-      <h2>Price by window (2BR, 4 guests)</h2>
-      <div style="overflow-x:auto">
-      <table>
-        <thead><tr><th>Area</th><th class="num">25–28</th><th class="num">26–29</th><th class="num">27–30</th></tr></thead>
-        <tbody>
-          <tr><td>Calangute–Baga</td><td class="num best">27.2k · 32.0k</td><td class="num">28.5k · 32.5k</td><td class="num">27.0k · 32.4k</td></tr>
-          <tr><td>Candolim</td><td class="num best">27.2k · 30.5k</td><td class="num">24.0k · 32.4k</td><td class="num">27.5k · 32.6k</td></tr>
-          <tr><td>Anjuna–Vagator–Siolim</td><td class="num">26.4k · 31.8k</td><td class="num">26.2k · 32.4k</td><td class="num best">17.2k · 30.8k</td></tr>
-          <tr><td>South Goa</td><td class="num">27.0k · 30.3k</td><td class="num">30.3k · 30.3k</td><td class="num">30.3k · 30.3k</td></tr>
-        </tbody>
-      </table>
-      </div>
-      <p class="note">Each cell: cheapest · typical (median) total for 3 nights, from Airbnb on 7 Dec 2026. The windows differ by only ₹1–2k; 25–28 is slightly cheapest in Calangute–Candolim.</p>
+      <h2>Plan if you stay North</h2>
+      <div id="daysN"></div>
     </section>
-
     <section>
-      <h2>Suggested 4-day route (Calangute base)</h2>
-      <div id="days"></div>
+      <h2>Plan if you stay South (Palolem base)</h2>
+      <div id="daysS"></div>
     </section>
-
-    <section>
-      <h2>Airbnbs <span id="wlabel" class="note"></span></h2>
-      <div class="list" id="list"></div>
-    </section>
+    <p class="note" id="stamp"></p>
   </aside>
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="data.js"></script>
 <script>
-// ---------- DATA ----------
+// ---------- DATA (places + zones + routes; listings live in data.js) ----------
 const PLACES = [
   // must visit (red)
   {n:"Baga Beach", c:"must", ll:[15.5565,73.7513], d:"Busiest beach in Goa: shacks, water sports, nightlife after dark."},
@@ -156,8 +173,8 @@ const PLACES = [
   {n:"Candolim Beach", c:"should", ll:[15.5157,73.7627], d:"Cleaner, calmer stretch next to Calangute."},
   {n:"Sinquerim Beach", c:"should", ll:[15.4985,73.7675], d:"Below Fort Aguada; good for parasailing and dolphin trips."},
   {n:"Vagator Beach", c:"should", ll:[15.6000,73.7346], d:"Red cliffs, sunset spots and clubs above the beach."},
-  {n:"Arpora Saturday Night Market", c:"should", ll:[15.5689,73.7624], d:"Open Saturdays only (26 Dec). Food, live music, shopping."},
-  {n:"Anjuna Flea Market", c:"should", ll:[15.5713,73.7414], d:"Wednesdays only (30 Dec), so only works with a 27–30 stay."},
+  {n:"Arpora Saturday Night Market", c:"should", ll:[15.5689,73.7624], d:"Saturday 26 Dec is in your trip! Food, live music, shopping."},
+  {n:"Anjuna Flea Market", c:"should", ll:[15.5713,73.7414], d:"Wednesdays only, so you miss it (23 & 30 Dec)."},
   {n:"Ashwem & Morjim Beach", c:"should", ll:[15.6430,73.7240], d:"Quiet, wide beaches with boutique shacks. Olive ridley turtle nesting site."},
   {n:"Arambol Beach & Sweet Water Lake", c:"should", ll:[15.6870,73.7035], d:"Drum circle at sunset, freshwater lake behind the beach."},
   {n:"Mandovi River Sunset Cruise", c:"should", ll:[15.5003,73.8265], d:"1-hour evening cruise from Panjim jetty with Goan folk dance."},
@@ -178,67 +195,44 @@ const PLACES = [
   {n:"Floating casinos, Panjim", c:"skip", k:"Overhyped", ll:[15.5010,73.8300], d:"Expensive entry, crowded over Christmas."}
 ];
 
+
 const ZONES = [
-  {rank:1, n:"Calangute–Baga–Candolim", ll:[[15.565,73.748],[15.565,73.772],[15.530,73.778],[15.505,73.782],[15.500,73.765],[15.530,73.756]], why:"Closest to the most red pins, most choice, 10 min to Fort Aguada and Anjuna."},
-  {rank:2, n:"Anjuna–Vagator–Siolim", ll:[[15.635,73.728],[15.636,73.800],[15.595,73.800],[15.570,73.785],[15.568,73.738]], why:"Cliffs, cafés and Chapora Fort; a bit calmer, good 2BHKs near Siolim."},
-  {rank:3, n:"Ashwem–Mandrem", ll:[[15.672,73.705],[15.672,73.732],[15.640,73.738],[15.640,73.718]], why:"Quiet beaches; had the cheapest good 2BR (₹17.2k) in every window."},
-  {rank:4, n:"Palolem–Talpona", ll:[[15.022,74.012],[15.022,74.045],[14.968,74.055],[14.968,74.030]], why:"Most beautiful beach, but 2 hours from North Goa's sights."},
-  {rank:5, n:"Colva–Benaulim–Arossim", ll:[[15.345,73.895],[15.345,73.915],[15.220,73.945],[15.220,73.925]], why:"Long quiet beaches; far from most must-visits."}
+  {k:"calangute", n:"Calangute–Baga–Candolim", side:"North", ll:[[15.565,73.748],[15.565,73.772],[15.530,73.778],[15.505,73.782],[15.500,73.765],[15.530,73.756]]},
+  {k:"anjuna", n:"Anjuna–Vagator–Siolim", side:"North", ll:[[15.635,73.728],[15.636,73.800],[15.595,73.810],[15.570,73.795],[15.568,73.738]]},
+  {k:"mandrem", n:"Morjim–Ashwem–Mandrem–Arambol", side:"North", ll:[[15.705,73.695],[15.705,73.725],[15.640,73.740],[15.625,73.735],[15.625,73.718],[15.660,73.705]]},
+  {k:"panjim", n:"Panjim (Goa island)", side:"Central", ll:[[15.510,73.790],[15.510,73.880],[15.470,73.880],[15.440,73.820],[15.455,73.795]]},
+  {k:"colva", n:"Majorda–Colva–Benaulim", side:"South", ll:[[15.345,73.895],[15.345,73.920],[15.220,73.950],[15.220,73.925]]},
+  {k:"palolem", n:"Agonda–Palolem–Patnem", side:"South", ll:[[15.055,73.975],[15.055,74.000],[15.000,74.050],[14.975,74.055],[14.975,74.025],[15.030,73.985]]}
 ];
 
-// prices: 3-night totals incl. fees, 4 guests. keys are check-in day.
-const STAYS = [
-  {id:"53651141", n:"2BHK near Calangute Beach", a:"Calangute", r:4.75, rc:189, ll:[15.5422,73.7647], p:{25:33832,26:34832}},
-  {id:"47985467", n:"Serenity Abode 2BR apartment", a:"Arpora", r:4.94, rc:148, ll:[15.5655,73.7601], p:{25:34266,26:34266}},
-  {id:"33482593", n:"Pindari Palms", a:"Calangute", r:4.72, rc:166, ll:[15.5530,73.7615], p:{25:28238,26:32830}},
-  {id:"48389866", n:"Areia De Goa 2BHK", a:"Baga", r:4.71, rc:150, ll:[15.5474,73.7635], p:{26:32486}},
-  {id:"29977068", n:"2BR flat near Tito's Lane", a:"Baga", r:4.64, rc:109, ll:[15.5573,73.7566], p:{26:33015,27:32579}},
-  {id:"1134713572348367060", n:"Saurina's Premium 2BHK with pool", a:"Candolim", r:4.69, rc:127, ll:[15.5186,73.7672], p:{27:30450}},
-  {id:"1475433217740747250", n:"Tranquil 2BHK & pool", a:"Candolim", r:4.65, rc:52, ll:[15.5200,73.7700], p:{25:33000}},
-  {id:"11594658", n:"Luxurious 2BHK furnished apartment", a:"Candolim", r:4.84, rc:83, ll:[15.5191,73.7682], p:{26:24000}},
-  {id:"1266649838416205013", n:"2BHK house near Candolim beach", a:"Calangute", r:4.75, rc:53, ll:[15.5316,73.7667], p:{26:30900}},
-  {id:"1340429857761795469", n:"Family 2BHK apartment", a:"Candolim", r:4.83, rc:29, ll:[15.5101,73.7738], p:{27:27600}},
-  {id:"45716939", n:"Seeta De Goa", a:"Candolim", r:4.82, rc:38, ll:[15.5084,73.7746], p:{27:34730}},
-  {id:"1117287329969331161", n:"Penthouse 2BHK with terrace", a:"Calangute", r:4.74, rc:23, ll:[15.5504,73.7666], p:{27:27000}},
-  {id:"1252585280760569198", n:"2BHK top-floor flat", a:"Candolim", r:4.86, rc:14, ll:[15.5239,73.7693], p:{25:32400}},
-  {id:"48802920", n:"Boho 2BHK AC apartment", a:"Anjuna/Assagao", r:4.74, rc:214, ll:[15.5892,73.7799], p:{25:34437}},
-  {id:"12923746", n:"The Nest 2BHK", a:"Siolim", r:4.81, rc:52, ll:[15.6253,73.7729], p:{25:29902}},
-  {id:"1351360722188194090", n:"2BHK Oasis Retreat near Thalassa", a:"Siolim", r:4.81, rc:105, ll:[15.6213,73.7929], p:{26:30359,27:28879}},
-  {id:"1351379333946708601", n:"Serene 2BHK near Thalassa", a:"Siolim", r:4.85, rc:100, ll:[15.6222,73.7938], p:{26:32141}},
-  {id:"48099738", n:"Robert House at Ashwem", a:"Mandrem", r:4.91, rc:99, ll:[15.6557,73.7181], p:{25:17220,26:17220,27:17220}},
-  {id:"1166533966234321859", n:"2BHK duplex, 100 m to Talpona beach", a:"Canacona", r:4.82, rc:149, ll:[14.9783,74.0443], p:{25:34500,26:34500,27:34500}},
-  {id:"1172222728512628432", n:"2BHK duplex @ Talpona", a:"Canacona", r:4.84, rc:181, ll:[14.9790,74.0470], p:{27:34500}},
-  {id:"744695794405277320", n:"Casa Regal 2BHK, terrace pool", a:"Colva", r:4.70, rc:225, ll:[15.2773,73.9202], p:{25:27000}},
-  {id:"1359139688885951338", n:"Exquisite 2BHK by the beach", a:"Benaulim", r:4.88, rc:112, ll:[15.2609,73.9290], p:{27:33000}},
-  {id:"17288920", n:"ParkWalfredo beachside 2BR", a:"Arossim", r:4.94, rc:102, ll:[15.3366,73.9010], p:{25:32510,26:32070,27:32450}},
-  {id:"1012845088349168715", n:"Bombay Velvet @ Seacoast", a:"Varca", r:4.64, rc:143, ll:[15.2273,73.9350], p:{25:34500,26:34500}},
-  {id:"1073770084927486564", n:"Serene 2BR apartment (inland)", a:"Porvorim", r:4.87, rc:69, ll:[15.5346,73.8166], p:{25:30515,26:30515,27:32585}},
-  {id:"1063029192082721419", n:"2BR serviced apartment (inland)", a:"Socorro", r:4.90, rc:42, ll:[15.5342,73.8184], p:{25:30515}},
-  {id:"1268890421649518566", n:"Verdant Vista (inland)", a:"Mapusa", r:5.0, rc:31, ll:[15.6169,73.8138], p:{25:34864,27:32384}}
+const DAYS_N = [
+  {l:"Thu 24", t:"Arrive, drop bags. Candolim/Sinquerim beach → Fort Aguada at sunset. Christmas Eve midnight mass or beach party.", stops:["Sinquerim Beach","Fort Aguada & Lighthouse"]},
+  {l:"Fri 25", t:"Christmas day on the cliffs: Anjuna → Vagator → Chapora Fort sunset.", stops:["Anjuna Beach","Vagator Beach","Chapora Fort (Vagator)"]},
+  {l:"Sat 26", t:"Quiet beaches: Ashwem/Morjim → Arambol drum circle. Night: Arpora Saturday Night Market.", stops:["Ashwem & Morjim Beach","Arambol Beach & Sweet Water Lake","Arpora Saturday Night Market"]},
+  {l:"Sun 27", t:"Check out 11:00 → Old Goa basilica → Fontainhas → Mandovi cruise → train (Karmali/Thivim is closest).", stops:["Basilica of Bom Jesus, Old Goa","Fontainhas, Panjim","Mandovi River Sunset Cruise"]}
 ];
-
-const WINDOWS = [{k:25,l:"25–28 Dec",ci:"2026-12-25",co:"2026-12-28"},{k:26,l:"26–29 Dec",ci:"2026-12-26",co:"2026-12-29"},{k:27,l:"27–30 Dec",ci:"2026-12-27",co:"2026-12-30"}];
-
-const DAYS = [
-  {l:"Day 1", t:"Arrive, check in. Calangute → Baga beach for sunset.", stops:["Calangute Beach","Baga Beach"]},
-  {l:"Day 2", t:"North cliffs: Anjuna → Vagator → Chapora Fort at sunset.", stops:["Anjuna Beach","Vagator Beach","Chapora Fort (Vagator)"]},
-  {l:"Day 3", t:"Heritage: Old Goa basilica → Fontainhas → Mandovi cruise → Fort Aguada.", stops:["Basilica of Bom Jesus, Old Goa","Fontainhas, Panjim","Mandovi River Sunset Cruise","Fort Aguada & Lighthouse"]},
-  {l:"Day 4", t:"Slow morning at Candolim beach, check out.", stops:["Sinquerim Beach","Candolim Beach"]},
-  {l:"Optional", t:"Long day trip south: Cabo de Rama → Palolem → boat to Butterfly Beach (2 h each way).", stops:["Cabo de Rama Fort","Palolem Beach","Butterfly Beach"], opt:true}
+const DAYS_S = [
+  {l:"Thu 24", t:"Arrive at Madgaon, cab to Palolem (≈1 h). Palolem beach sunset, Christmas Eve at the shacks or midnight mass.", stops:["Palolem Beach"]},
+  {l:"Fri 25", t:"Boat from Palolem to Butterfly Beach (dolphins), then Agonda and Cola lagoon.", stops:["Palolem Beach","Butterfly Beach","Cola Beach lagoon"]},
+  {l:"Sat 26", t:"Cabo de Rama fort in the morning, then a day trip north: Old Goa basilica → Fontainhas → back by evening (≈2 h each way). Or stay lazy at Galgibaga.", stops:["Cabo de Rama Fort","Basilica of Bom Jesus, Old Goa","Fontainhas, Panjim"]},
+  {l:"Sun 27", t:"Check out 11:00 → Galgibaga turtle beach → Colva for lunch → train from Madgaon.", stops:["Galgibaga Beach","Colva Beach"]}
 ];
 
 // ---------- MAP ----------
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-const map = L.map('map',{zoomControl:true}).setView([15.45,73.88],10);
+const map = L.map('map',{zoomControl:true}).setView([15.35,73.9],10);
 const street = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(map);
 const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Imagery © Esri'});
 L.control.layers({"Map":street,"Satellite":sat},null,{position:'topleft'}).addTo(map);
 
+const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const gmaps = (name) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(name+', Goa')}`;
 const colorOf = c => ({must:css('--must'),should:css('--should'),skip:css('--skip')})[c];
 const labelOf = p => p.c==='must'?'Must visit':p.c==='should'?'Should visit':p.k;
+const TYPE = {airbnb:{l:'Airbnb',site:'Airbnb'}, hotel:{l:'Hotel',site:'the site'}, hostel:{l:'Hostel',site:'the site'}};
+const siteOf = u => /airbnb/.test(u)?'Airbnb':/booking\.com/.test(u)?'Booking.com':/hostelworld/.test(u)?'Hostelworld':/makemytrip/.test(u)?'MakeMyTrip':/agoda/.test(u)?'Agoda':/goibibo/.test(u)?'Goibibo':'website';
 
-const groups = {must:L.layerGroup(), should:L.layerGroup(), skip:L.layerGroup(), zones:L.layerGroup(), route:L.layerGroup(), stays:L.layerGroup()};
+const groups = {must:L.layerGroup(), should:L.layerGroup(), skip:L.layerGroup(), zones:L.layerGroup(), route:L.layerGroup(), airbnb:L.layerGroup(), hotel:L.layerGroup(), hostel:L.layerGroup()};
 const placeByName = {};
 PLACES.forEach(p=>{
   placeByName[p.n]=p;
@@ -247,51 +241,81 @@ PLACES.forEach(p=>{
   groups[p.c].addLayer(m);
 });
 
+const zoneInfo = Object.fromEntries((typeof ZONE_NOTES!=='undefined'?ZONE_NOTES:[]).map(z=>[z.k,z]));
+const zoneRank = k => zoneInfo[k]?.rank ?? 99;
+ZONES.sort((a,b)=>zoneRank(a.k)-zoneRank(b.k));
+const zonePoly = {};
 ZONES.forEach(z=>{
+  const info = zoneInfo[z.k]||{};
   const poly = L.polygon(z.ll,{color:css('--zone'),weight:2,dashArray:'6 5',fillColor:css('--zone'),fillOpacity:.14,smoothFactor:2});
-  poly.bindPopup(`<span class="tag" style="background:${css('--zone')}">Stay zone #${z.rank}</span><h3>${z.n}</h3>${z.why}`);
-  groups.zones.addLayer(poly);
+  poly.bindPopup(`<span class="tag" style="background:${css('--zone')}">${z.side}${info.rank?` · #${info.rank}`:''}</span><h3>${z.n}</h3>${esc(info.why||'')}`);
+  groups.zones.addLayer(poly); zonePoly[z.k]=poly;
   const c = poly.getBounds().getCenter();
-  groups.zones.addLayer(L.marker([poly.getBounds().getNorth(), c.lng],{interactive:false,icon:L.divIcon({className:'',html:`<div class="zlabel">#${z.rank} ${z.n}</div>`,iconSize:[0,0],iconAnchor:[-6,14]})}));
+  groups.zones.addLayer(L.marker([poly.getBounds().getNorth(), c.lng],{interactive:false,icon:L.divIcon({className:'',html:`<div class="zlabel">${info.rank?'#'+info.rank+' ':''}${z.n}</div>`,iconSize:[0,0],iconAnchor:[-6,14]})}));
 });
 
-let stopNo = 0;
-DAYS.forEach(d=>{
-  const pts = d.stops.map(s=>placeByName[s].ll);
-  groups.route.addLayer(L.polyline(pts,{color:'#13232b',weight:3,opacity:.8,dashArray:d.opt?'2 8':'8 7'}));
-  if(!d.opt) d.stops.forEach(s=>{ stopNo++; groups.route.addLayer(L.marker(placeByName[s].ll,{interactive:false,icon:L.divIcon({className:'',html:`<div class="stopno">${stopNo}</div>`,iconSize:[0,0]})})); });
+function drawRoute(days, color, dash){
+  let no=0, prev=null;
+  days.forEach(d=>{
+    const pts = d.stops.map(s=>placeByName[s].ll);
+    if(prev) groups.route.addLayer(L.polyline([prev,pts[0]],{color,weight:2,opacity:.35,dashArray:'2 6'}));
+    if(pts.length>1) groups.route.addLayer(L.polyline(pts,{color,weight:3,opacity:.85,dashArray:dash}));
+    prev = pts.at(-1);
+  });
+}
+drawRoute(DAYS_N,'#13232b','8 7');
+drawRoute(DAYS_S,'#c2410c','8 7');
+
+// ---------- LISTINGS ----------
+const visible = {must:true,should:true,skip:true,zones:true,route:true,airbnb:true,hotel:true,hostel:true};
+const markers = {};
+const fmtK = n => '₹'+(n/1000).toFixed(1).replace(/\.0$/,'')+'k';
+const inr = n => '₹'+Number(n).toLocaleString('en-IN');
+const stars = s => s.rs===10 ? `${s.r}/10` : `★ ${s.r}`;
+
+LIST.forEach((s,i)=>{
+  s.id = 'L'+i;
+  const img = s.img?.[0] ? `<img class="pop-img" src="${esc(s.img[0])}" alt="" loading="lazy">` : '';
+  const m = L.marker(s.ll,{zIndexOffset:500+(s.pick?100:0),icon:L.divIcon({className:'',html:`<span class="pill ${s.t}${s.pick?' pick':''}">${s.pick?'★ ':''}${fmtK(s.p)}</span>`,iconSize:[0,0]})});
+  m.bindPopup(`${img}<span class="tag t-${s.t}">${TYPE[s.t].l} · ${esc(s.a)}</span><h3>${esc(s.n)}</h3>${stars(s)} (${s.rc} reviews)${s.b?' · '+esc(s.b):''}<br><b>${inr(s.p)}</b> for 4 people, 3 nights<br><span class="note">${esc(s.pn||'')}</span>${s.j?`<p class="jn">${esc(s.j)}</p>`:''}<a href="${esc(s.u)}" target="_blank" rel="noopener">Open on ${siteOf(s.u)} ↗</a>`,{maxWidth:290});
+  markers[s.id]=m; groups[s.t].addLayer(m);
 });
-// connect days into one continuous loop (day end → next day start), skip optional
-for(let i=0;i<DAYS.length-2;i++){
-  const a=placeByName[DAYS[i].stops.at(-1)].ll, b=placeByName[DAYS[i+1].stops[0]].ll;
-  groups.route.addLayer(L.polyline([a,b],{color:'#13232b',weight:2,opacity:.35,dashArray:'2 6'}));
+
+function card(s){
+  const img = s.img?.[0] ? `<img src="${esc(s.img[0])}" alt="" loading="lazy">` : '<div class="noimg"></div>';
+  const pc = [...(s.pros||[]).slice(0,2).map(x=>`<li class="pro">${esc(x)}</li>`), ...(s.cons||[]).slice(0,2).map(x=>`<li class="con">${esc(x)}</li>`)].join('');
+  return `<article class="card ${s.pick?'is-pick':''}" data-id="${s.id}" data-t="${s.t}">
+    <button class="thumb" data-id="${s.id}" aria-label="Show ${esc(s.n)} on map">${img}</button>
+    <div class="cbody">
+      <div class="ctop"><span class="tag t-${s.t}">${TYPE[s.t].l}</span>${s.pick?'<span class="tag pickt">★ Judge pick</span>':''}</div>
+      <b class="cname">${esc(s.n)}</b>
+      <div class="cmeta"><span class="price">${inr(s.p)}</span> · ${stars(s)} (${s.rc}) · ${esc(s.a)}${s.b?' · '+esc(s.b):''}</div>
+      ${s.j?`<p class="jn">${esc(s.j)}</p>`:''}
+      ${pc?`<ul class="pc">${pc}</ul>`:''}
+      <details><summary>Photos &amp; reviews</summary><p><b>Photos:</b> ${esc(s.ph)}</p><p><b>Reviews:</b> ${esc(s.rv)}</p><p class="note">${esc(s.pn||'')}</p></details>
+      <a class="go" href="${esc(s.u)}" target="_blank" rel="noopener">Open on ${siteOf(s.u)} ↗</a>
+    </div></article>`;
 }
 
-// ---------- STATE ----------
-let win = 25;
-const visible = {must:true,should:true,skip:true,zones:true,route:true,stays:true};
-const stayMarkers = {};
-
-function fmtK(n){ return '₹'+(n/1000).toFixed(1).replace(/\.0$/,'')+'k'; }
-function abnbUrl(s){ const w=WINDOWS.find(x=>x.k===win); return `https://www.airbnb.co.in/rooms/${s.id}?check_in=${w.ci}&check_out=${w.co}&adults=4`; }
-
-function renderStays(){
-  groups.stays.clearLayers();
-  const avail = STAYS.filter(s=>s.p[win]).sort((a,b)=>a.p[win]-b.p[win]);
-  const cheapest = avail.slice(0,3).map(s=>s.id);
-  avail.forEach(s=>{
-    const m = L.marker(s.ll,{zIndexOffset:500,icon:L.divIcon({className:'',html:`<span class="pill ${cheapest.includes(s.id)?'hi':''}">${fmtK(s.p[win])}</span>`,iconSize:[0,0]})});
-    const others = WINDOWS.map(w=>`${w.l}: ${s.p[w.k]?'₹'+s.p[w.k].toLocaleString('en-IN'):'—'}`).join('<br>');
-    m.bindPopup(`<span class="tag" style="background:${css('--stay')}">Airbnb · ${s.a}</span><h3>${s.n}</h3>★ ${s.r} (${s.rc} reviews) · 2+ bedrooms<br><b>₹${s.p[win].toLocaleString('en-IN')}</b> for 3 nights<br><span style="color:#5b6b70">${others}</span><br><a href="${abnbUrl(s)}" target="_blank" rel="noopener">Open on Airbnb ↗</a>`);
-    stayMarkers[s.id]=m; groups.stays.addLayer(m);
-  });
-  const list = document.getElementById('list');
-  list.innerHTML = avail.map(s=>`<div class="row" tabindex="0" data-id="${s.id}"><b>${s.n}</b><span class="price">₹${s.p[win].toLocaleString('en-IN')}</span><span class="meta">${s.a} · ★ ${s.r} (${s.rc})${cheapest.includes(s.id)?' · <span class="best">3 cheapest</span>':''}</span></div>`).join('');
-  document.getElementById('wlabel').textContent = `· ${avail.length} for ${WINDOWS.find(w=>w.k===win).l}`;
-  list.querySelectorAll('.row').forEach(r=>{
-    const go=()=>{ const s=STAYS.find(x=>x.id===r.dataset.id); if(!visible.stays){toggleLayer('stays',true);} map.flyTo(s.ll,15,{duration:.8}); setTimeout(()=>stayMarkers[s.id].openPopup(),850); if(innerWidth<860) document.getElementById('map').scrollIntoView({behavior:'smooth'}); };
-    r.addEventListener('click',go); r.addEventListener('keydown',e=>{if(e.key==='Enter')go();});
-  });
+let typeFilter = 'all';
+function renderAreas(){
+  const el = document.getElementById('areas');
+  el.innerHTML = ZONES.map(z=>{
+    const info = zoneInfo[z.k]||{};
+    const items = LIST.filter(s=>s.z===z.k && (typeFilter==='all'||s.t===typeFilter)).sort((a,b)=>(b.pick?1:0)-(a.pick?1:0) || ({airbnb:0,hotel:1,hostel:2}[a.t]-{airbnb:0,hotel:1,hostel:2}[b.t]) || a.p-b.p);
+    return `<div class="area">
+      <button class="ahead" data-z="${z.k}"><span class="n">${info.rank||'–'}</span><span><b>${z.n}</b> <span class="side s-${z.side}">${z.side}</span>${info.why?`<span class="why">${esc(info.why)}</span>`:''}</span></button>
+      ${items.length?items.map(card).join(''):'<p class="note">Nothing found for these dates.</p>'}
+    </div>`;
+  }).join('');
+  el.querySelectorAll('.thumb').forEach(b=>b.addEventListener('click',()=>focusListing(b.dataset.id)));
+  el.querySelectorAll('.ahead').forEach(b=>b.addEventListener('click',()=>{ map.flyToBounds(zonePoly[b.dataset.z].getBounds(),{padding:[40,40],duration:.8}); if(innerWidth<860) document.getElementById('map').scrollIntoView({behavior:'smooth'}); }));
+}
+function focusListing(id){
+  const s = LIST.find(x=>x.id===id);
+  if(!visible[s.t]) toggleLayer(s.t,true);
+  map.flyTo(s.ll,15,{duration:.8}); setTimeout(()=>markers[id].openPopup(),850);
+  if(innerWidth<860) document.getElementById('map').scrollIntoView({behavior:'smooth'});
 }
 
 function toggleLayer(k,force){
@@ -301,20 +325,23 @@ function toggleLayer(k,force){
 }
 
 // ---------- UI ----------
-document.getElementById('windows').innerHTML = WINDOWS.map(w=>`<button class="chip" id="w${w.k}" data-k="${w.k}" aria-pressed="${w.k===win}">${w.l}</button>`).join('');
-document.querySelectorAll('#windows .chip').forEach(b=>b.addEventListener('click',()=>{ win=+b.dataset.k; document.querySelectorAll('#windows .chip').forEach(x=>x.setAttribute('aria-pressed',x===b)); renderStays(); }));
-
-const LAYERS=[['must','Must visit','--must'],['should','Should visit','--should'],['skip','Gems / skip','--skip'],['zones','Stay zones','--zone'],['route','Route','--route'],['stays','Airbnbs','--stay']];
-document.getElementById('layers').innerHTML = LAYERS.map(([k,l,c])=>`<button class="chip" id="l-${k}" data-k="${k}" aria-pressed="true"><i class="dot" style="background:var(${c})"></i>${l}</button>`).join('');
+const LAYERS=[['must','Must visit','--must'],['should','Should visit','--should'],['skip','Gems / skip','--skip'],['zones','Stay areas','--zone'],['route','Routes','--route'],['airbnb','Airbnbs','--airbnb'],['hotel','Hotels','--hotel'],['hostel','Hostels','--hostel']];
+document.getElementById('layers').innerHTML = LAYERS.map(([k,l,c])=>`<button class="chip" data-k="${k}" aria-pressed="true"><i class="dot" style="background:var(${c})"></i>${l}</button>`).join('');
 document.querySelectorAll('#layers .chip').forEach(b=>b.addEventListener('click',()=>toggleLayer(b.dataset.k)));
 
-document.getElementById('zones').innerHTML = ZONES.map(z=>`<div class="zr"><span class="n">${z.rank}</span><div><b>${z.n}</b><p>${z.why}</p></div></div>`).join('');
-document.getElementById('days').innerHTML = DAYS.map(d=>`<div class="day"><b>${d.l}</b><span>${d.t}</span></div>`).join('');
+const TYPES=[['all','All'],['airbnb','Airbnbs'],['hotel','Hotels'],['hostel','Hostels']];
+document.getElementById('types').innerHTML = TYPES.map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
+document.querySelectorAll('#types .chip').forEach(b=>b.addEventListener('click',()=>{ typeFilter=b.dataset.k; document.querySelectorAll('#types .chip').forEach(x=>x.setAttribute('aria-pressed',x===b)); renderAreas(); }));
+
+const dayHtml = ds => ds.map(d=>`<div class="day"><b>${d.l}</b><span>${d.t}</span></div>`).join('');
+document.getElementById('daysN').innerHTML = dayHtml(DAYS_N) + '<p class="note">Dark dashed line on the map.</p>';
+document.getElementById('daysS').innerHTML = dayHtml(DAYS_S) + '<p class="note">Orange dashed line on the map.</p>';
+if(typeof VERDICT!=='undefined' && VERDICT){ document.getElementById('verdict').innerHTML = VERDICT; document.getElementById('verdict-sec').hidden=false; }
+if(typeof STAMP!=='undefined') document.getElementById('stamp').textContent = STAMP;
 
 Object.values(groups).forEach(g=>g.addTo(map));
-renderStays();
-// open zoomed in on North Goa (where the route is); zoom out for the south
-map.fitBounds(L.latLngBounds([[15.68,73.71],[15.48,73.92]]));
+renderAreas();
+map.fitBounds(L.latLngBounds([[15.71,73.69],[14.97,74.06]]),{padding:[10,10]});
 </script>
 </body>
 </html>
